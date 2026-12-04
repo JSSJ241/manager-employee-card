@@ -1,0 +1,1844 @@
+<div id="managerEmployeeCardMockup">
+  <style>
+    #managerEmployeeCardMockup {
+      --bg: light-dark(#eef2f5, #101418);
+      --shell: light-dark(#ffffff, #171b20);
+      --shell-2: light-dark(#f7f9fb, #1d2329);
+      --panel: light-dark(#ffffff, #20262d);
+      --panel-soft: light-dark(#f5f7f9, #252c33);
+      --text: light-dark(#18202a, #f4f6f8);
+      --muted: light-dark(#6b7682, #a7b0ba);
+      --line: light-dark(#dde3e8, #353d46);
+      --line-strong: light-dark(#cbd3da, #46505b);
+      --brand: light-dark(#d81e2c, #ff5a64);
+      --brand-soft: light-dark(#fff0f2, #472329);
+      --success: light-dark(#157a52, #52c79a);
+      --success-soft: light-dark(#e9f7f0, #1f4335);
+      --warning: light-dark(#a76408, #f4bd64);
+      --warning-soft: light-dark(#fff5e4, #49391f);
+      --danger: light-dark(#b42318, #ff7a72);
+      --danger-soft: light-dark(#fff0ee, #492724);
+      --info: light-dark(#275f9e, #77b5ff);
+      --info-soft: light-dark(#edf5ff, #20364d);
+      --gold: light-dark(#bc7d12, #f0b84b);
+      --company-logo: url("data:image/png;base64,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");
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.35;
+    }
+
+    #managerEmployeeCardMockup *,
+    #managerEmployeeCardMockup *::before,
+    #managerEmployeeCardMockup *::after {
+      box-sizing: border-box;
+    }
+
+    #managerEmployeeCardMockup button,
+    #managerEmployeeCardMockup input,
+    #managerEmployeeCardMockup select {
+      font: inherit;
+    }
+
+    #managerEmployeeCardMockup .single-mockup {
+      --stage-min-height: 1020px;
+      color: var(--text);
+    }
+
+    #managerEmployeeCardMockup .mock-variant {
+      min-height: var(--stage-min-height);
+      overflow: hidden;
+      color: var(--text);
+    }
+
+    #managerEmployeeCardMockup .mock-variant[hidden] {
+      display: none !important;
+    }
+
+    #managerEmployeeCardMockup .app {
+      min-height: 1020px;
+      background: var(--bg);
+    }
+
+    #managerEmployeeCardMockup .topbar {
+      height: 64px;
+      padding: 0 22px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      background: var(--shell);
+      border-bottom: 1px solid var(--line);
+    }
+
+    #managerEmployeeCardMockup .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 238px;
+    }
+
+    #managerEmployeeCardMockup .brand-mark {
+      width: 35px;
+      height: 35px;
+      flex: 0 0 auto;
+      background: var(--company-logo) center / contain no-repeat;
+    }
+
+    #managerEmployeeCardMockup .brand-name {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    #managerEmployeeCardMockup .brand-note {
+      margin-top: 1px;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    #managerEmployeeCardMockup .top-nav {
+      display: flex;
+      align-items: stretch;
+      gap: 6px;
+      height: 64px;
+    }
+
+    #managerEmployeeCardMockup .top-nav button {
+      border: 0;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      padding: 0 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .top-nav button.active {
+      color: var(--text);
+      border-bottom-color: var(--brand);
+    }
+
+    #managerEmployeeCardMockup .top-person {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+    }
+
+    #managerEmployeeCardMockup .mini-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--brand);
+      color: light-dark(#fff, #16191d);
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    #managerEmployeeCardMockup .workspace {
+      display: block;
+      min-height: 956px;
+    }
+
+    #managerEmployeeCardMockup .icon {
+      width: 18px;
+      height: 18px;
+      stroke-width: 1.9;
+    }
+
+    #managerEmployeeCardMockup .main {
+      min-width: 0;
+      padding: 18px 24px 28px;
+    }
+
+    #managerEmployeeCardMockup .crumbs {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 10px;
+    }
+
+    #managerEmployeeCardMockup .crumbs strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    #managerEmployeeCardMockup .page-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      margin-bottom: 14px;
+    }
+
+    #managerEmployeeCardMockup .page-title {
+      margin: 0;
+      font-size: 25px;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      font-weight: 750;
+    }
+
+    #managerEmployeeCardMockup .page-subtitle {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    #managerEmployeeCardMockup .page-actions {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    #managerEmployeeCardMockup .button {
+      min-height: 36px;
+      border-radius: 9px;
+      border: 1px solid var(--line-strong);
+      background: var(--panel);
+      color: var(--text);
+      padding: 0 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 650;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .button.primary {
+      border-color: var(--brand);
+      background: var(--brand);
+      color: light-dark(#fff, #15191e);
+    }
+
+    #managerEmployeeCardMockup .button.ghost {
+      background: transparent;
+      border-color: transparent;
+      color: var(--muted);
+    }
+
+    #managerEmployeeCardMockup .hero {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(330px, 0.8fr);
+      gap: 22px;
+      box-shadow: 0 8px 24px light-dark(rgba(27, 39, 50, 0.06), rgba(0, 0, 0, 0.18));
+    }
+
+    #managerEmployeeCardMockup .identity {
+      display: grid;
+      grid-template-columns: 78px minmax(0, 1fr);
+      gap: 16px;
+      min-width: 0;
+    }
+
+    #managerEmployeeCardMockup .avatar {
+      width: 78px;
+      height: 78px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at 26% 18%, rgba(255,255,255,.5), transparent 30%),
+        linear-gradient(145deg, var(--brand), light-dark(#7d1620, #71333a));
+      color: #fff;
+      font-size: 25px;
+      font-weight: 750;
+      letter-spacing: 0.02em;
+    }
+
+    #managerEmployeeCardMockup .name-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    #managerEmployeeCardMockup .person-name {
+      margin: 0;
+      font-size: 23px;
+      font-weight: 760;
+      letter-spacing: -0.02em;
+    }
+
+    #managerEmployeeCardMockup .status-pill,
+    #managerEmployeeCardMockup .tag,
+    #managerEmployeeCardMockup .survey-status {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      border-radius: 999px;
+      font-size: 10px;
+      line-height: 1;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    #managerEmployeeCardMockup .status-pill {
+      padding: 7px 9px;
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    #managerEmployeeCardMockup .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    #managerEmployeeCardMockup .role {
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    #managerEmployeeCardMockup .person-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-top: 13px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    #managerEmployeeCardMockup .person-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    #managerEmployeeCardMockup .summary-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 9px;
+      align-content: center;
+    }
+
+    #managerEmployeeCardMockup .metric {
+      background: var(--panel-soft);
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      padding: 12px;
+      min-width: 0;
+    }
+
+    #managerEmployeeCardMockup .metric-label {
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 650;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    #managerEmployeeCardMockup .metric-value {
+      margin-top: 5px;
+      font-size: 20px;
+      font-weight: 760;
+      letter-spacing: -0.025em;
+    }
+
+    #managerEmployeeCardMockup .metric-note {
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .tabs {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      margin: 16px 0 12px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    #managerEmployeeCardMockup .tabs button {
+      min-height: 34px;
+      border: 0;
+      border-radius: 8px;
+      background: transparent;
+      color: var(--muted);
+      padding: 0 12px;
+      font-size: 12px;
+      font-weight: 650;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .tabs button.active {
+      color: var(--text);
+      background: var(--panel);
+      box-shadow: inset 0 0 0 1px var(--line);
+    }
+
+    #managerEmployeeCardMockup .panel[hidden],
+    #managerEmployeeCardMockup [data-overview-panel][hidden] {
+      display: none !important;
+    }
+
+    #managerEmployeeCardMockup .dashboard-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.36fr) minmax(315px, 0.82fr);
+      gap: 12px;
+    }
+
+    #managerEmployeeCardMockup .stack {
+      display: grid;
+      gap: 12px;
+      align-content: start;
+      min-width: 0;
+    }
+
+    #managerEmployeeCardMockup .panel {
+      min-width: 0;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      padding: 16px;
+    }
+
+    #managerEmployeeCardMockup .panel-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    #managerEmployeeCardMockup .panel-title {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 730;
+      letter-spacing: -0.01em;
+    }
+
+    #managerEmployeeCardMockup .panel-subtitle {
+      margin: 3px 0 0;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .panel-link {
+      margin-left: auto;
+      border: 0;
+      background: transparent;
+      color: var(--brand);
+      font-size: 11px;
+      font-weight: 650;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .panel-head-actions {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    #managerEmployeeCardMockup .grid-layout {
+      display: grid;
+      grid-template-columns: 34px minmax(0, 1fr);
+      grid-template-rows: 24px minmax(0, 1fr) 28px;
+      gap: 8px;
+    }
+
+    #managerEmployeeCardMockup .axis-y {
+      grid-column: 1;
+      grid-row: 2;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 650;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    #managerEmployeeCardMockup .grid-columns {
+      grid-column: 2;
+      grid-row: 1;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 5px;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 700;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: .035em;
+    }
+
+    #managerEmployeeCardMockup .nine-grid {
+      grid-column: 2;
+      grid-row: 2;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-rows: repeat(3, minmax(53px, auto));
+      gap: 5px;
+    }
+
+    #managerEmployeeCardMockup .grid-cell {
+      position: relative;
+      min-height: 53px;
+      border-radius: 9px;
+      padding: 8px;
+      background: var(--panel-soft);
+      color: var(--muted);
+      font-size: 9px;
+      line-height: 1.2;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    #managerEmployeeCardMockup .grid-cell.high {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.middle {
+      background: var(--info-soft);
+      color: var(--info);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.watch {
+      background: var(--warning-soft);
+      color: var(--warning);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.expert {
+      background: light-dark(#f1f7e9, #2e3926);
+      color: light-dark(#617148, #c2d5aa);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.growth {
+      background: light-dark(#e5f6dc, #263d28);
+      color: light-dark(#3d7433, #a9d49e);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.star {
+      background: light-dark(#dcf5d6, #244529);
+      color: light-dark(#27703d, #99dca8);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.stable {
+      background: light-dark(#f8f0dc, #403722);
+      color: light-dark(#8a661d, #e2c986);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.core {
+      background: light-dark(#ffedaa, #4a3d18);
+      color: light-dark(#8c6800, #f5d767);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.uneven {
+      background: light-dark(#ffe0c8, #4b3020);
+      color: light-dark(#914b1b, #f0b883);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.risk {
+      background: light-dark(#ffdcdf, #4b2529);
+      color: light-dark(#912c37, #f3a5ad);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.potential-gap {
+      background: light-dark(#ffe9ab, #4a3d19);
+      color: light-dark(#88630b, #f6d66d);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.ready {
+      background: light-dark(#dcf6d5, #27452a);
+      color: light-dark(#2e743d, #a0dfa9);
+    }
+
+    #managerEmployeeCardMockup .grid-cell.selected {
+      color: var(--text);
+      background: var(--brand-soft);
+      box-shadow: inset 0 0 0 2px var(--brand);
+    }
+
+    #managerEmployeeCardMockup .grid-cell-label {
+      max-width: 125px;
+      font-weight: 650;
+    }
+
+    #managerEmployeeCardMockup .grid-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--brand);
+      align-self: flex-end;
+      box-shadow: 0 0 0 4px color-mix(in srgb, var(--brand) 17%, transparent);
+    }
+
+    #managerEmployeeCardMockup .axis-x {
+      grid-column: 2;
+      grid-row: 3;
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 650;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    #managerEmployeeCardMockup .grid-caption {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 12px;
+      align-items: center;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 10px;
+      color: var(--muted);
+    }
+
+    #managerEmployeeCardMockup .grid-caption strong {
+      color: var(--text);
+      font-size: 11px;
+    }
+
+    #managerEmployeeCardMockup .matrix-note {
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    #managerEmployeeCardMockup .matrix-note strong {
+      color: var(--text);
+      font-weight: 650;
+    }
+
+    #managerEmployeeCardMockup .value-list {
+      display: grid;
+      gap: 9px;
+    }
+
+    #managerEmployeeCardMockup .value-row {
+      display: grid;
+      grid-template-columns: minmax(150px, 1.1fr) minmax(90px, .8fr) 32px;
+      align-items: center;
+      gap: 10px;
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .value-name {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 600;
+    }
+
+    #managerEmployeeCardMockup .value-icon {
+      width: 25px;
+      height: 25px;
+      border-radius: 7px;
+      display: grid;
+      place-items: center;
+      color: var(--brand);
+      background: var(--brand-soft);
+    }
+
+    #managerEmployeeCardMockup .value-icon svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    #managerEmployeeCardMockup .track {
+      height: 7px;
+      border-radius: 999px;
+      background: var(--panel-soft);
+      overflow: hidden;
+    }
+
+    #managerEmployeeCardMockup .fill {
+      height: 100%;
+      border-radius: inherit;
+      background: var(--brand);
+    }
+
+    #managerEmployeeCardMockup .value-score {
+      text-align: right;
+      font-weight: 700;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    #managerEmployeeCardMockup .insight {
+      margin-top: 11px;
+      padding: 10px 11px;
+      border-radius: 9px;
+      background: var(--info-soft);
+      color: var(--info);
+      font-size: 10px;
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+    }
+
+    #managerEmployeeCardMockup .survey-summary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 7px;
+      margin-bottom: 11px;
+    }
+
+    #managerEmployeeCardMockup .survey-count {
+      padding: 9px;
+      border-radius: 9px;
+      background: var(--panel-soft);
+      border: 1px solid var(--line);
+    }
+
+    #managerEmployeeCardMockup .survey-count strong {
+      display: block;
+      font-size: 17px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    #managerEmployeeCardMockup .survey-count span {
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    #managerEmployeeCardMockup .survey-list {
+      display: grid;
+    }
+
+    #managerEmployeeCardMockup .survey-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 10px;
+      align-items: center;
+      padding: 9px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    #managerEmployeeCardMockup .survey-row:first-child {
+      border-top: 0;
+    }
+
+    #managerEmployeeCardMockup .survey-name {
+      font-size: 11px;
+      font-weight: 650;
+    }
+
+    #managerEmployeeCardMockup .survey-date {
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    #managerEmployeeCardMockup .survey-status {
+      min-height: 22px;
+      padding: 0 8px;
+    }
+
+    #managerEmployeeCardMockup .survey-status.ok {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    #managerEmployeeCardMockup .survey-status.wait {
+      background: var(--warning-soft);
+      color: var(--warning);
+    }
+
+    #managerEmployeeCardMockup .survey-status.miss {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    #managerEmployeeCardMockup .survey-status.none {
+      background: var(--panel-soft);
+      color: var(--muted);
+    }
+
+    #managerEmployeeCardMockup .survey-footnote {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    #managerEmployeeCardMockup .timeline {
+      display: grid;
+      gap: 0;
+    }
+
+    #managerEmployeeCardMockup .timeline-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 50px 12px minmax(0, 1fr);
+      gap: 8px;
+      min-height: 51px;
+    }
+
+    #managerEmployeeCardMockup .timeline-date {
+      color: var(--muted);
+      font-size: 9px;
+      padding-top: 1px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    #managerEmployeeCardMockup .timeline-rail {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    #managerEmployeeCardMockup .timeline-rail::after {
+      content: "";
+      position: absolute;
+      top: 9px;
+      bottom: -1px;
+      width: 1px;
+      background: var(--line);
+    }
+
+    #managerEmployeeCardMockup .timeline-item:last-child .timeline-rail::after {
+      display: none;
+    }
+
+    #managerEmployeeCardMockup .timeline-dot {
+      position: relative;
+      z-index: 1;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--brand);
+      margin-top: 3px;
+    }
+
+    #managerEmployeeCardMockup .timeline-title {
+      font-size: 10px;
+      font-weight: 650;
+    }
+
+    #managerEmployeeCardMockup .timeline-note {
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    #managerEmployeeCardMockup .attention {
+      display: grid;
+      gap: 8px;
+    }
+
+    #managerEmployeeCardMockup .attention-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      border-radius: 9px;
+      padding: 10px;
+      background: var(--warning-soft);
+      color: var(--warning);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .attention-item.info {
+      background: var(--info-soft);
+      color: var(--info);
+    }
+
+    #managerEmployeeCardMockup .attention-item strong {
+      display: block;
+      margin-bottom: 2px;
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .full-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+    }
+
+    #managerEmployeeCardMockup .full-table th {
+      padding: 8px 9px;
+      color: var(--muted);
+      text-align: left;
+      font-size: 9px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid var(--line);
+    }
+
+    #managerEmployeeCardMockup .full-table td {
+      padding: 11px 9px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: middle;
+    }
+
+    #managerEmployeeCardMockup .survey-detail-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(260px, .55fr);
+      gap: 12px;
+    }
+
+    #managerEmployeeCardMockup .privacy {
+      border-radius: 10px;
+      padding: 13px;
+      background: var(--info-soft);
+      color: var(--info);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .development-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 12px;
+    }
+
+    #managerEmployeeCardMockup .goal {
+      border-left: 3px solid var(--brand);
+      background: var(--panel-soft);
+      border-radius: 0 9px 9px 0;
+      padding: 11px 12px;
+    }
+
+    #managerEmployeeCardMockup .goal + .goal {
+      margin-top: 9px;
+    }
+
+    #managerEmployeeCardMockup .goal-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .goal-title span:last-child {
+      margin-left: auto;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 600;
+    }
+
+    #managerEmployeeCardMockup .goal-note {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    #managerEmployeeCardMockup .progress-line {
+      height: 6px;
+      margin-top: 9px;
+      border-radius: 999px;
+      background: var(--line);
+      overflow: hidden;
+    }
+
+    #managerEmployeeCardMockup .progress-line span {
+      display: block;
+      height: 100%;
+      border-radius: inherit;
+      background: var(--brand);
+    }
+
+    #managerEmployeeCardMockup .next-role {
+      display: grid;
+      place-items: center;
+      text-align: center;
+      min-height: 176px;
+      border-radius: 11px;
+      background:
+        radial-gradient(circle at 50% 0%, color-mix(in srgb, var(--brand) 15%, transparent), transparent 55%),
+        var(--panel-soft);
+      border: 1px solid var(--line);
+      padding: 15px;
+    }
+
+    #managerEmployeeCardMockup .next-role-icon {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: var(--brand);
+      background: var(--brand-soft);
+      margin-bottom: 8px;
+    }
+
+    #managerEmployeeCardMockup .next-role strong {
+      font-size: 15px;
+    }
+
+    #managerEmployeeCardMockup .next-role small {
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .demo-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 8px;
+      border-radius: 999px;
+      background: var(--panel-soft);
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 650;
+    }
+
+    /* Alternative: development-focused profile */
+    #managerEmployeeCardMockup .development-shell {
+      min-height: 1020px;
+      padding: 24px;
+      background:
+        radial-gradient(circle at 10% 0%, color-mix(in srgb, var(--brand) 13%, transparent), transparent 28%),
+        var(--bg);
+    }
+
+    #managerEmployeeCardMockup .development-window {
+      max-width: 1050px;
+      margin: 0 auto;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--panel);
+      overflow: hidden;
+      box-shadow: 0 22px 70px light-dark(rgba(30, 41, 50, .13), rgba(0, 0, 0, .34));
+    }
+
+    #managerEmployeeCardMockup .development-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-height: 62px;
+      padding: 0 20px;
+      border-bottom: 1px solid var(--line);
+      background: var(--shell);
+    }
+
+    #managerEmployeeCardMockup .development-brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      font-weight: 750;
+    }
+
+    #managerEmployeeCardMockup .development-brand .brand-mark {
+      width: 27px;
+      height: 27px;
+    }
+
+    #managerEmployeeCardMockup .breadcrumbs-compact {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .development-hero {
+      display: grid;
+      grid-template-columns: 84px minmax(0, 1fr) auto;
+      gap: 16px;
+      align-items: center;
+      padding: 24px;
+      background:
+        linear-gradient(120deg, color-mix(in srgb, var(--brand) 10%, var(--panel)), var(--panel) 55%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    #managerEmployeeCardMockup .development-hero .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      font-size: 26px;
+    }
+
+    #managerEmployeeCardMockup .development-hero h2 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 760;
+      letter-spacing: -0.025em;
+    }
+
+    #managerEmployeeCardMockup .development-hero p {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      max-width: 500px;
+    }
+
+    #managerEmployeeCardMockup .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 11px;
+    }
+
+    #managerEmployeeCardMockup .tag {
+      padding: 6px 9px;
+      background: var(--panel-soft);
+      border: 1px solid var(--line);
+      color: var(--muted);
+    }
+
+    #managerEmployeeCardMockup .tag.accent {
+      border-color: transparent;
+      background: var(--brand-soft);
+      color: var(--brand);
+    }
+
+    #managerEmployeeCardMockup .hero-next {
+      align-self: stretch;
+      min-width: 205px;
+      display: grid;
+      align-content: center;
+      padding: 15px;
+      border-radius: 13px;
+      background: var(--shell);
+      border: 1px solid var(--line);
+    }
+
+    #managerEmployeeCardMockup .hero-next small {
+      color: var(--muted);
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .hero-next strong {
+      margin-top: 5px;
+      font-size: 16px;
+    }
+
+    #managerEmployeeCardMockup .hero-next span {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .development-body {
+      padding: 20px 24px 24px;
+      display: grid;
+      grid-template-columns: 1.02fr .98fr;
+      gap: 14px;
+    }
+
+    #managerEmployeeCardMockup .development-body .panel {
+      box-shadow: none;
+    }
+
+    #managerEmployeeCardMockup .matrix-large .nine-grid {
+      grid-template-rows: repeat(3, minmax(62px, auto));
+      gap: 6px;
+    }
+
+    #managerEmployeeCardMockup .matrix-large .grid-cell {
+      min-height: 62px;
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .timeline-wide {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 11px;
+    }
+
+    #managerEmployeeCardMockup .mini-wave {
+      position: relative;
+      min-height: 74px;
+      padding: 9px;
+      border-radius: 9px;
+      background: var(--panel-soft);
+      border: 1px solid var(--line);
+    }
+
+    #managerEmployeeCardMockup .mini-wave strong {
+      display: block;
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .mini-wave span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    #managerEmployeeCardMockup .mini-wave .wave-mark {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--success-soft);
+      color: var(--success);
+      font-size: 9px;
+      font-weight: 800;
+    }
+
+    #managerEmployeeCardMockup .mini-wave.wait .wave-mark {
+      background: var(--warning-soft);
+      color: var(--warning);
+    }
+
+    #managerEmployeeCardMockup .mini-wave.miss .wave-mark {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    #managerEmployeeCardMockup .focus-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    #managerEmployeeCardMockup .focus-item {
+      border-radius: 10px;
+      padding: 10px;
+      background: var(--panel-soft);
+      border: 1px solid var(--line);
+    }
+
+    #managerEmployeeCardMockup .focus-item strong {
+      display: block;
+      font-size: 17px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    #managerEmployeeCardMockup .focus-item span {
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    @media (max-width: 900px) {
+      #managerEmployeeCardMockup .single-mockup {
+        --stage-min-height: 1540px;
+      }
+
+      #managerEmployeeCardMockup .hero,
+      #managerEmployeeCardMockup .dashboard-grid,
+      #managerEmployeeCardMockup .survey-detail-grid,
+      #managerEmployeeCardMockup .development-grid,
+      #managerEmployeeCardMockup .development-body {
+        grid-template-columns: 1fr;
+      }
+
+      #managerEmployeeCardMockup .app,
+      #managerEmployeeCardMockup .development-shell {
+        min-height: 1540px;
+      }
+
+      #managerEmployeeCardMockup .development-hero {
+        grid-template-columns: 70px minmax(0, 1fr);
+      }
+
+      #managerEmployeeCardMockup .hero-next {
+        grid-column: 1 / -1;
+        min-width: 0;
+      }
+    }
+
+    @media (max-width: 620px) {
+      #managerEmployeeCardMockup .single-mockup {
+        --stage-min-height: 2160px;
+      }
+
+      #managerEmployeeCardMockup .topbar {
+        padding: 0 12px;
+        gap: 10px;
+      }
+
+      #managerEmployeeCardMockup .brand {
+        min-width: 0;
+      }
+
+      #managerEmployeeCardMockup .brand-note,
+      #managerEmployeeCardMockup .top-nav,
+      #managerEmployeeCardMockup .top-person span {
+        display: none;
+      }
+
+      #managerEmployeeCardMockup .main,
+      #managerEmployeeCardMockup .development-shell {
+        padding: 14px;
+      }
+
+      #managerEmployeeCardMockup .page-line,
+      #managerEmployeeCardMockup .identity {
+        grid-template-columns: 1fr;
+      }
+
+      #managerEmployeeCardMockup .page-line {
+        flex-direction: column;
+      }
+
+      #managerEmployeeCardMockup .page-actions {
+        margin-left: 0;
+        flex-wrap: wrap;
+      }
+
+      #managerEmployeeCardMockup .hero {
+        padding: 14px;
+      }
+
+      #managerEmployeeCardMockup .summary-metrics,
+      #managerEmployeeCardMockup .survey-summary,
+      #managerEmployeeCardMockup .focus-strip,
+      #managerEmployeeCardMockup .timeline-wide {
+        grid-template-columns: 1fr;
+      }
+
+      #managerEmployeeCardMockup .value-row {
+        grid-template-columns: minmax(115px, 1fr) minmax(75px, .7fr) 30px;
+      }
+
+      #managerEmployeeCardMockup .tabs {
+        overflow-x: auto;
+      }
+
+      #managerEmployeeCardMockup .development-hero {
+        grid-template-columns: 1fr;
+        text-align: left;
+      }
+
+      #managerEmployeeCardMockup .development-hero .avatar {
+        width: 66px;
+        height: 66px;
+      }
+
+      #managerEmployeeCardMockup .breadcrumbs-compact {
+        display: none;
+      }
+
+      #managerEmployeeCardMockup .survey-detail-grid {
+        grid-template-columns: 1fr;
+      }
+
+      #managerEmployeeCardMockup .full-table {
+        min-width: 560px;
+      }
+
+      #managerEmployeeCardMockup .table-wrap {
+        overflow-x: auto;
+      }
+    }
+  </style>
+
+  <div class="single-mockup" aria-label="Карточка сотрудника для руководителя">
+    <section class="mock-variant" data-variant="Управленческий обзор" aria-label="Карточка сотрудника: управленческий обзор">
+      <div class="app">
+        <header class="topbar">
+          <div class="brand">
+            <div class="brand-mark" role="img" aria-label="Пиксель Плюс"></div>
+            <div>
+              <div class="brand-name">Пиксель Плюс</div>
+              <div class="brand-note">кадровый портал</div>
+            </div>
+          </div>
+          <nav class="top-nav" aria-label="Основная навигация">
+            <button type="button">Главная</button>
+            <button type="button">Опрос 360</button>
+            <button type="button" class="active">Руководителям</button>
+            <button type="button">Компания</button>
+          </nav>
+          <div class="top-person">
+            <div class="mini-avatar">ТР</div>
+            <span>Татьяна Риб<br><small style="color:var(--muted)">Руководитель</small></span>
+          </div>
+        </header>
+
+        <div class="workspace">
+          <main class="main">
+            <div class="crumbs">
+              <span>Руководителям</span><span>›</span><span>Сотрудники</span><span>›</span><strong>Анна Морозова</strong>
+            </div>
+            <div class="page-line">
+              <div>
+                <h1 class="page-title">Карточка сотрудника</h1>
+                <p class="page-subtitle">Профиль для руководителей и HR: результаты, потенциал, ценности и развитие</p>
+              </div>
+              <div class="page-actions">
+                <span class="demo-note"><i data-lucide="sparkles" class="icon" aria-hidden="true"></i> Демо-данные</span>
+                <button type="button" class="button"><i data-lucide="history" class="icon" aria-hidden="true"></i> История</button>
+                <button type="button" class="button primary"><i data-lucide="calendar-plus" class="icon" aria-hidden="true"></i> Запланировать 1:1</button>
+              </div>
+            </div>
+
+            <section class="hero" aria-label="Основные сведения о сотруднике">
+              <div class="identity">
+                <div class="avatar">АМ</div>
+                <div>
+                  <div class="name-row">
+                    <h2 class="person-name">Анна Морозова</h2>
+                    <span class="status-pill"><span class="status-dot"></span>В работе</span>
+                  </div>
+                  <div class="role">Senior SEO-специалист · Производство</div>
+                  <div class="person-meta">
+                    <span><i data-lucide="building-2" class="icon" aria-hidden="true"></i>SEO и реклама</span>
+                    <span><i data-lucide="user-round" class="icon" aria-hidden="true"></i>Руководитель: Роман Герасимов</span>
+                    <span><i data-lucide="map-pin" class="icon" aria-hidden="true"></i>Казань</span>
+                    <span><i data-lucide="calendar-days" class="icon" aria-hidden="true"></i>Стаж 2 года 7 мес.</span>
+                  </div>
+                </div>
+              </div>
+              <div class="summary-metrics">
+                <div class="metric">
+                  <div class="metric-label">9-box</div>
+                  <div class="metric-value">9 / 9</div>
+                  <div class="metric-note">Звезда</div>
+                </div>
+                <div class="metric">
+                  <div class="metric-label">Ценности</div>
+                  <div class="metric-value">4,6</div>
+                  <div class="metric-note">средняя оценка</div>
+                </div>
+                <div class="metric">
+                  <div class="metric-label">Опросы</div>
+                  <div class="metric-value">86%</div>
+                  <div class="metric-note">за последние 6 волн</div>
+                </div>
+              </div>
+            </section>
+
+            <div class="tabs" role="tablist" aria-label="Разделы карточки">
+              <button type="button" class="active" data-tab="overview" aria-selected="true">Обзор</button>
+              <button type="button" data-tab="surveys" aria-selected="false">Опросы</button>
+              <button type="button" data-tab="development" aria-selected="false">Развитие</button>
+            </div>
+
+            <div data-overview-panel="overview">
+              <div class="dashboard-grid">
+                <div class="stack">
+                  <section class="panel matrix-large">
+                    <div class="panel-head">
+                      <div>
+                        <h3 class="panel-title">9-box: результат × потенциал</h3>
+                        <p class="panel-subtitle">Оценка руководителя и HR, 22 ноября 2026</p>
+                      </div>
+                      <button type="button" class="panel-link">Изменить оценку</button>
+                    </div>
+                    <div class="grid-layout" role="img" aria-label="Матрица 9-box. Анна находится в ячейке «Звезда»: высокий результат и высокий потенциал">
+                      <div class="grid-columns" aria-hidden="true">
+                        <span>Низкий потенциал</span><span>Средний потенциал</span><span>Высокий потенциал</span>
+                      </div>
+                      <div class="axis-y">Результат</div>
+                      <div class="nine-grid">
+                        <div class="grid-cell expert" data-tooltip="Действие: удерживать, признавать вклад и давать экспертные задачи"><span class="grid-cell-label">Надёжный эксперт</span></div>
+                        <div class="grid-cell growth" data-tooltip="Действие: давать кросс-функциональные проекты и развивать смежные компетенции"><span class="grid-cell-label">Потенциальный лидер</span></div>
+                        <div class="grid-cell star selected" data-tooltip="Действие: включить в кадровый резерв, давать стратегические задачи и удерживать">
+                          <span class="grid-cell-label">Звезда</span>
+                          <span class="grid-dot" aria-hidden="true"></span>
+                        </div>
+                        <div class="grid-cell stable"><span class="grid-cell-label">Стабильный исполнитель</span></div>
+                        <div class="grid-cell core"><span class="grid-cell-label">Ядро</span></div>
+                        <div class="grid-cell uneven"><span class="grid-cell-label">Высокий потенциал, средняя отдача</span></div>
+                        <div class="grid-cell risk"><span class="grid-cell-label">Зона риска</span></div>
+                        <div class="grid-cell potential-gap"><span class="grid-cell-label">Не реализует потенциал</span></div>
+                        <div class="grid-cell ready"><span class="grid-cell-label">Потенциал без результатов</span></div>
+                      </div>
+                      <div class="axis-x">Потенциал</div>
+                    </div>
+                    <div class="matrix-note"><strong>Строки:</strong> высокая, средняя и низкая результативность в текущей роли.</div>
+                    <div class="grid-caption">
+                      <div><strong>«Звезда» · высокий результат · высокий потенциал</strong><br>Готова к роли эксперта-лидера и расширению зоны ответственности.</div>
+                      <span class="tag accent">Кандидат в кадровый резерв</span>
+                    </div>
+                  </section>
+
+                  <section class="panel">
+                    <div class="panel-head">
+                      <div>
+                        <h3 class="panel-title">Ценности и проактивность</h3>
+                        <p class="panel-subtitle">Последняя калибровка и наблюдаемые факты</p>
+                      </div>
+                      <button type="button" class="panel-link">Все критерии</button>
+                    </div>
+                    <div class="value-list">
+                      <div class="value-row">
+                        <div class="value-name"><span class="value-icon"><i data-lucide="shield-check" aria-hidden="true"></i></span>Надёжность</div>
+                        <div class="track"><div class="fill" style="width:94%"></div></div>
+                        <div class="value-score">4,7</div>
+                      </div>
+                      <div class="value-row">
+                        <div class="value-name"><span class="value-icon"><i data-lucide="trending-up" aria-hidden="true"></i></span>Развитие</div>
+                        <div class="track"><div class="fill" style="width:88%"></div></div>
+                        <div class="value-score">4,4</div>
+                      </div>
+                      <div class="value-row">
+                        <div class="value-name"><span class="value-icon"><i data-lucide="sun" aria-hidden="true"></i></span>Позитивный настрой</div>
+                        <div class="track"><div class="fill" style="width:92%"></div></div>
+                        <div class="value-score">4,6</div>
+                      </div>
+                      <div class="value-row">
+                        <div class="value-name"><span class="value-icon"><i data-lucide="handshake" aria-hidden="true"></i></span>Честность</div>
+                        <div class="track"><div class="fill" style="width:96%"></div></div>
+                        <div class="value-score">4,8</div>
+                      </div>
+                    </div>
+                    <div class="insight"><i data-lucide="lightbulb" aria-hidden="true"></i><span><strong>Проактивность:</strong> 3 инициативы за квартал, 2 доведены до внедрения. Сильный сигнал — самостоятельно подняла проблему потерь лидов и довела проверку гипотезы до результата.</span></div>
+                  </section>
+                </div>
+
+                <div class="stack">
+                  <section class="panel">
+                    <div class="panel-head">
+                      <div>
+                        <h3 class="panel-title">Прохождение опросов</h3>
+                        <p class="panel-subtitle">Статусы последних волн</p>
+                      </div>
+                      <button type="button" class="panel-link" data-open-tab="surveys">Все</button>
+                    </div>
+                    <div class="survey-summary">
+                      <div class="survey-count"><strong>6</strong><span>пройдено</span></div>
+                      <div class="survey-count"><strong>1</strong><span>не завершён</span></div>
+                      <div class="survey-count"><strong>0</strong><span>просрочено</span></div>
+                    </div>
+                    <div class="survey-list">
+                      <div class="survey-row">
+                        <div><div class="survey-name">Опрос 360</div><div class="survey-date">12.11.2026 · завершён</div></div>
+                        <span class="survey-status ok">Пройден</span>
+                      </div>
+                      <div class="survey-row">
+                        <div><div class="survey-name">Gallup Q12</div><div class="survey-date">Октябрь 2026 · завершён</div></div>
+                        <span class="survey-status ok">Пройден</span>
+                      </div>
+                      <div class="survey-row">
+                        <div><div class="survey-name">NPS</div><div class="survey-date">04.12.2026 · ожидается ответ</div></div>
+                        <span class="survey-status wait">Ждёт</span>
+                      </div>
+                      <div class="survey-row">
+                        <div><div class="survey-name">Пульс-опрос 2</div><div class="survey-date">Сентябрь 2026 · не завершён</div></div>
+                        <span class="survey-status miss">Пропущен</span>
+                      </div>
+                      <div class="survey-row">
+                        <div><div class="survey-name">Диагностика выгорания</div><div class="survey-date">Ноябрь 2026 · доступ только HR</div></div>
+                        <span class="survey-status none">Скрыто</span>
+                      </div>
+                    </div>
+                    <div class="survey-footnote">Руководителю показываются факты участия и разрешённые агрегаты. Свободные ответы не отображаются.</div>
+                  </section>
+
+                  <section class="panel">
+                    <div class="panel-head">
+                      <div>
+                        <h3 class="panel-title">Развитие</h3>
+                        <p class="panel-subtitle">Текущий цикл 1:1 и ИПР</p>
+                      </div>
+                    </div>
+                    <div class="timeline">
+                      <div class="timeline-item">
+                        <div class="timeline-date">14.11.26</div>
+                        <div class="timeline-rail"><span class="timeline-dot"></span></div>
+                        <div><div class="timeline-title">1:1 о развитии проведён</div><div class="timeline-note">Цель: расширение ответственности</div></div>
+                      </div>
+                      <div class="timeline-item">
+                        <div class="timeline-date">18.11.26</div>
+                        <div class="timeline-rail"><span class="timeline-dot"></span></div>
+                        <div><div class="timeline-title">ИПР обновлён</div><div class="timeline-note">2 шага · 1 из 2 в работе</div></div>
+                      </div>
+                      <div class="timeline-item">
+                        <div class="timeline-date">18.02.27</div>
+                        <div class="timeline-rail"><span class="timeline-dot"></span></div>
+                        <div><div class="timeline-title">Проверка прогресса</div><div class="timeline-note">Цель — роль Senior+ / Lead</div></div>
+                      </div>
+                    </div>
+                  </section>
+
+                  <section class="panel">
+                    <div class="panel-head">
+                      <div>
+                        <h3 class="panel-title">На что обратить внимание</h3>
+                        <p class="panel-subtitle">Сигналы для управленческого контакта</p>
+                      </div>
+                    </div>
+                    <div class="attention">
+                      <div class="attention-item"><i data-lucide="circle-alert" aria-hidden="true"></i><div><strong>Один пропуск опроса</strong>Уточнить формат и причину на ближайшем 1:1.</div></div>
+                      <div class="attention-item info"><i data-lucide="sparkles" aria-hidden="true"></i><div><strong>Готовность к росту</strong>Есть доказанный результат и поддержка руководителя.</div></div>
+                    </div>
+                  </section>
+                </div>
+              </div>
+            </div>
+
+            <div data-overview-panel="surveys" hidden>
+              <section class="panel">
+                <div class="panel-head">
+                  <div>
+                    <h3 class="panel-title">Карта прохождения опросов</h3>
+                    <p class="panel-subtitle">Разделены приглашение, прохождение, исключение и результат</p>
+                  </div>
+                  <span class="tag">Период: 12 месяцев</span>
+                </div>
+                <div class="survey-detail-grid">
+                  <div class="table-wrap">
+                    <table class="full-table">
+                      <thead>
+                        <tr><th>Опрос</th><th>Волна</th><th>Статус</th><th>Дата ответа</th><th>Результат</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td>Опрос 360</td><td>Ноябрь 2026</td><td><span class="survey-status ok">Пройден</span></td><td>18.11.2026</td><td>21,4 / 25</td></tr>
+                        <tr><td>Gallup Q12</td><td>IV кв. 2026</td><td><span class="survey-status ok">Пройден</span></td><td>21.10.2026</td><td>Командный индекс</td></tr>
+                        <tr><td>NPS</td><td>Декабрь 2026</td><td><span class="survey-status wait">Ждёт ответа</span></td><td>—</td><td>После закрытия</td></tr>
+                        <tr><td>Пульс-опрос 2</td><td>Сентябрь 2026</td><td><span class="survey-status miss">Не завершён</span></td><td>—</td><td>Недоступно</td></tr>
+                        <tr><td>Пульс-опрос 1</td><td>Июнь 2026</td><td><span class="survey-status ok">Пройден</span></td><td>11.06.2026</td><td>4,3 / 5</td></tr>
+                        <tr><td>«Хранитель»</td><td>Август 2026</td><td><span class="survey-status ok">Пройден</span></td><td>14.08.2026</td><td>Групповой отчёт</td></tr>
+                        <tr><td>Диагностика выгорания</td><td>Ноябрь 2026</td><td><span class="survey-status none">Скрыто</span></td><td>—</td><td>Только HR</td></tr>
+                        <tr><td>Пульс-опрос 3</td><td>Май 2026</td><td><span class="survey-status none">Не назначен</span></td><td>—</td><td>—</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="stack">
+                    <div class="privacy">
+                      <strong style="display:flex;align-items:center;gap:6px;margin-bottom:6px"><i data-lucide="lock-keyhole" class="icon" aria-hidden="true"></i>Правило доступа</strong>
+                      Руководитель видит сотрудников своей команды и факт отправки/завершения опроса. Свободные ответы и чувствительные результаты в общую карточку руководителя не выводятся.
+                    </div>
+                    <div class="panel" style="padding:13px">
+                      <div class="metric-label">Следующее действие</div>
+                      <div style="margin-top:7px;font-size:12px;font-weight:700">NPS · напомнить 09.12.2026</div>
+                      <div class="metric-note" style="margin-top:4px">Если волна уже закрыта — не отправлять напоминание, а зафиксировать причину пропуска.</div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <div data-overview-panel="development" hidden>
+              <div class="development-grid">
+                <section class="panel">
+                  <div class="panel-head">
+                    <div>
+                      <h3 class="panel-title">Индивидуальный план развития</h3>
+                      <p class="panel-subtitle">Владелец разговора — непосредственный руководитель</p>
+                    </div>
+                    <div class="panel-head-actions">
+                      <span class="tag accent">1 из 2 в работе</span>
+                      <button type="button" class="button primary"><i data-lucide="clipboard-plus" class="icon" aria-hidden="true"></i>Поставить индивидуальный план</button>
+                    </div>
+                  </div>
+                  <div class="goal">
+                    <div class="goal-title"><i data-lucide="presentation" class="icon" aria-hidden="true"></i><span>Провести защиту инициативы по потерям лидов</span><span>до 20.01</span></div>
+                    <div class="goal-note">Результат: снижение потерь на 10% в двух пилотных проектах.</div>
+                    <div class="progress-line"><span style="width:64%"></span></div>
+                  </div>
+                  <div class="goal">
+                    <div class="goal-title"><i data-lucide="users" class="icon" aria-hidden="true"></i><span>Провести две воркшоп-сессии для команды</span><span>с 12.01</span></div>
+                    <div class="goal-note">Поддержка руководителя: согласовать темы и освободить время команды.</div>
+                    <div class="progress-line"><span style="width:20%"></span></div>
+                  </div>
+                </section>
+                <section class="panel">
+                  <div class="panel-head">
+                    <div>
+                      <h3 class="panel-title">Следующая роль</h3>
+                      <p class="panel-subtitle">Предварительное решение по итогам 1:1</p>
+                    </div>
+                  </div>
+                  <div class="next-role">
+                    <div class="next-role-icon"><i data-lucide="arrow-up-right" class="icon" aria-hidden="true"></i></div>
+                    <strong>Senior+ / Lead-трек</strong>
+                    <small>Критерии: самостоятельная защита инициатив<br>и наставничество в команде</small>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </section>
+
+    <section class="mock-variant" data-variant="Развитие в фокусе" aria-label="Карточка сотрудника: развитие в фокусе" hidden aria-hidden="true">
+      <div class="development-shell">
+        <div class="development-window">
+          <header class="development-top">
+            <div class="development-brand">
+              <div class="brand-mark" role="img" aria-label="Пиксель Плюс"></div>
+              Пиксель Плюс · Руководителям
+            </div>
+            <div class="breadcrumbs-compact">Сотрудники / SEO / Анна Морозова</div>
+            <button type="button" class="button ghost"><i data-lucide="x" class="icon" aria-hidden="true"></i>Закрыть</button>
+          </header>
+
+          <section class="development-hero">
+            <div class="avatar">АМ</div>
+            <div>
+              <h2>Анна Морозова</h2>
+              <p>Senior SEO-специалист · Отдел SEO и рекламы · Руководитель: Роман Герасимов</p>
+              <div class="hero-badges">
+                <span class="tag accent">Звезда</span>
+                <span class="tag">Команда «Производство»</span>
+                <span class="tag">Стаж 2 года 7 мес.</span>
+              </div>
+            </div>
+            <div class="hero-next">
+              <small>Следующая проверка</small>
+              <strong>18 февраля 2027</strong>
+              <span>1:1 · прогресс по ИПР</span>
+              <button type="button" class="button primary" style="width:100%;margin-top:10px"><i data-lucide="clipboard-plus" class="icon" aria-hidden="true"></i>Поставить индивидуальный план</button>
+            </div>
+          </section>
+
+          <div class="development-body">
+            <div class="stack">
+              <section class="panel matrix-large">
+                <div class="panel-head">
+                  <div>
+                    <h3 class="panel-title">Позиция 9-box</h3>
+                    <p class="panel-subtitle">Результат × потенциал · калибровка 22.11.2026</p>
+                  </div>
+                  <span class="tag accent">9 / 9</span>
+                </div>
+                <div class="grid-layout" role="img" aria-label="Матрица 9-box с выделенной ячейкой «Звезда»">
+                  <div class="grid-columns" aria-hidden="true">
+                    <span>Низкий потенциал</span><span>Средний потенциал</span><span>Высокий потенциал</span>
+                  </div>
+                  <div class="axis-y">Результат</div>
+                  <div class="nine-grid">
+                    <div class="grid-cell expert">Надёжный эксперт</div>
+                    <div class="grid-cell growth">Потенциальный лидер</div>
+                    <div class="grid-cell star selected"><span>Звезда</span><span class="grid-dot" aria-hidden="true"></span></div>
+                    <div class="grid-cell stable">Стабильный исполнитель</div>
+                    <div class="grid-cell core">Ядро</div>
+                    <div class="grid-cell uneven">Высокий потенциал, средняя отдача</div>
+                    <div class="grid-cell risk">Зона риска</div>
+                    <div class="grid-cell potential-gap">Не реализует потенциал</div>
+                    <div class="grid-cell ready">Потенциал без результатов</div>
+                  </div>
+                  <div class="axis-x">Потенциал</div>
+                </div>
+                <div class="matrix-note"><strong>Строки:</strong> высокая, средняя и низкая результативность в текущей роли.</div>
+                <div class="grid-caption">
+                  <span><strong>«Звезда»: высокая результативность и высокий потенциал.</strong><br>Кандидат в кадровый резерв; нужны стратегическая задача и регулярная проверка прогресса.</span>
+                  <button type="button" class="button">Черновик решения</button>
+                </div>
+              </section>
+
+              <section class="panel">
+                <div class="panel-head">
+                  <div>
+                    <h3 class="panel-title">Опросы: последние сигналы</h3>
+                    <p class="panel-subtitle">Факт прохождения и разрешённые результаты</p>
+                  </div>
+                  <span class="tag">6 из 7 пройдено</span>
+                </div>
+                <div class="timeline-wide">
+                  <div class="mini-wave"><strong>Опрос 360</strong><span>18.11.2026<br>21,4 / 25</span><div class="wave-mark">✓</div></div>
+                  <div class="mini-wave"><strong>Gallup Q12</strong><span>Октябрь 2026<br>Командный</span><div class="wave-mark">✓</div></div>
+                  <div class="mini-wave wait"><strong>NPS</strong><span>Декабрь 2026<br>Ждёт ответа</span><div class="wave-mark">…</div></div>
+                  <div class="mini-wave miss"><strong>Пульс 2</strong><span>Сентябрь 2026<br>Не завершён</span><div class="wave-mark">×</div></div>
+                </div>
+              </section>
+            </div>
+
+            <div class="stack">
+              <section class="panel">
+                <div class="panel-head">
+                  <div>
+                    <h3 class="panel-title">Профиль ценностей</h3>
+                    <p class="panel-subtitle">Калибровка руководителя и HR</p>
+                  </div>
+                </div>
+                <div class="value-list">
+                  <div class="value-row">
+                    <div class="value-name"><span class="value-icon"><i data-lucide="shield-check" aria-hidden="true"></i></span>Надёжность</div>
+                    <div class="track"><div class="fill" style="width:94%"></div></div>
+                    <div class="value-score">4,7</div>
+                  </div>
+                  <div class="value-row">
+                    <div class="value-name"><span class="value-icon"><i data-lucide="trending-up" aria-hidden="true"></i></span>Развитие</div>
+                    <div class="track"><div class="fill" style="width:88%"></div></div>
+                    <div class="value-score">4,4</div>
+                  </div>
+                  <div class="value-row">
+                    <div class="value-name"><span class="value-icon"><i data-lucide="sun" aria-hidden="true"></i></span>Позитив</div>
+                    <div class="track"><div class="fill" style="width:92%"></div></div>
+                    <div class="value-score">4,6</div>
+                  </div>
+                  <div class="value-row">
+                    <div class="value-name"><span class="value-icon"><i data-lucide="handshake" aria-hidden="true"></i></span>Честность</div>
+                    <div class="track"><div class="fill" style="width:96%"></div></div>
+                    <div class="value-score">4,8</div>
+                  </div>
+                </div>
+                <div class="focus-strip">
+                  <div class="focus-item"><strong>3</strong><span>инициативы</span></div>
+                  <div class="focus-item"><strong>2</strong><span>внедрены</span></div>
+                  <div class="focus-item"><strong>1</strong><span>в работе</span></div>
+                </div>
+              </section>
+
+              <section class="panel">
+                <div class="panel-head">
+                  <div>
+                    <h3 class="panel-title">Следующий шаг руководителя</h3>
+                    <p class="panel-subtitle">Развитие без замены управленческой ответственности</p>
+                  </div>
+                </div>
+                <div class="attention">
+                  <div class="attention-item info"><i data-lucide="messages-square" aria-hidden="true"></i><div><strong>Провести 1:1 по готовности к роли Senior+ / Lead</strong>Дата: 18.02.2027. В фокусе — доказательства самостоятельности и наставничества.</div></div>
+                  <div class="attention-item"><i data-lucide="clipboard-check" aria-hidden="true"></i><div><strong>Закрыть один шаг ИПР к проверке</strong>Зафиксировать измеримый результат до следующей встречи.</div></div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (() => {
+      const root = document.getElementById("managerEmployeeCardMockup");
+      if (!root) return;
+
+      const tabButtons = Array.from(root.querySelectorAll("[data-tab]"));
+      const overviewPanels = Array.from(root.querySelectorAll("[data-overview-panel]"));
+
+      function showPanel(name) {
+        tabButtons.forEach((button) => {
+          const active = button.dataset.tab === name;
+          button.classList.toggle("active", active);
+          button.setAttribute("aria-selected", String(active));
+        });
+        overviewPanels.forEach((panel) => {
+          panel.hidden = panel.dataset.overviewPanel !== name;
+        });
+        if (globalThis.lucide) {
+          lucide.createIcons({ attrs: { width: 16, height: 16 } });
+        }
+      }
+
+      tabButtons.forEach((button) => {
+        button.addEventListener("click", () => showPanel(button.dataset.tab));
+      });
+
+      root.querySelectorAll("[data-open-tab]").forEach((button) => {
+        button.addEventListener("click", () => showPanel(button.dataset.openTab));
+      });
+    })();
+  </script>
+</div>
