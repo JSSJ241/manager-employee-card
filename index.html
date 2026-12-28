@@ -1959,6 +1959,7 @@
     }
 
     #managerEmployeeCardMockup .home-nav {
+      grid-row: 1 / span 2;
       overflow: hidden;
       align-self: start;
       border-radius: 9px;
@@ -2124,6 +2125,45 @@
       background: var(--brand);
     }
 
+    #managerEmployeeCardMockup .employee-section-tabs {
+      border-top: 1px solid var(--line);
+      gap: 10px;
+      padding: 0 12px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    #managerEmployeeCardMockup .employee-section-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    #managerEmployeeCardMockup .employee-section-tabs .home-profile-tab {
+      flex: 0 0 auto;
+      white-space: nowrap;
+    }
+
+    #managerEmployeeCardMockup .employee-tab-panel[hidden] {
+      display: none !important;
+    }
+
+    #managerEmployeeCardMockup .employee-tab-summary {
+      display: grid;
+      gap: 7px;
+      padding: 15px 17px 17px;
+      color: var(--muted);
+      font-size: 10px;
+      line-height: 1.4;
+    }
+
+    #managerEmployeeCardMockup .employee-tab-summary strong {
+      color: var(--text);
+      font-weight: 650;
+    }
+
+    #managerEmployeeCardMockup .employee-tab-summary span {
+      display: block;
+    }
+
     #managerEmployeeCardMockup .home-profile-body {
       padding: 17px;
     }
@@ -2232,13 +2272,84 @@
       text-decoration: underline;
     }
 
+    #managerEmployeeCardMockup .home-bonus-details {
+      padding: 16px 17px 18px;
+      background: var(--shell);
+    }
+
+    #managerEmployeeCardMockup .home-bonus-details .bonus-summary {
+      gap: 10px;
+      margin-bottom: 11px;
+      padding: 0;
+      background: transparent;
+    }
+
+    #managerEmployeeCardMockup .home-bonus-details .bonus-trophy {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+    }
+
+    #managerEmployeeCardMockup .home-bonus-details .bonus-trophy .icon {
+      width: 20px;
+      height: 20px;
+    }
+
+    #managerEmployeeCardMockup .home-bonus-details .bonus-summary-copy {
+      font-size: 10.5px;
+      line-height: 1.35;
+    }
+
+    #managerEmployeeCardMockup .home-bonus-lines {
+      display: grid;
+      gap: 7px;
+    }
+
+    #managerEmployeeCardMockup .home-bonus-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 3px;
+      color: var(--muted);
+      font-size: 10px;
+      line-height: 1.35;
+    }
+
+    #managerEmployeeCardMockup .home-bonus-line strong {
+      color: var(--text);
+      font-weight: 650;
+    }
+
+    #managerEmployeeCardMockup .home-bonus-line .bonus-edit,
+    #managerEmployeeCardMockup .home-bonus-line .bonus-inline-help {
+      width: 18px;
+      height: 18px;
+      margin-left: 1px;
+      border-radius: 5px;
+    }
+
+    #managerEmployeeCardMockup .home-bonus-line .bonus-edit .icon,
+    #managerEmployeeCardMockup .home-bonus-line .bonus-inline-help .icon {
+      width: 14px;
+      height: 14px;
+    }
+
+    #managerEmployeeCardMockup .home-bonus-value {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
     #managerEmployeeCardMockup .home-calendar-card {
+      display: flex;
+      flex-direction: column;
       padding: 22px 20px 20px;
     }
 
     #managerEmployeeCardMockup .home-calendar-head {
       display: flex;
       align-items: center;
+      flex: 0 0 auto;
       gap: 12px;
       margin-bottom: 18px;
     }
@@ -2279,9 +2390,10 @@
 
     #managerEmployeeCardMockup .home-calendar-layout {
       display: grid;
+      flex: 1;
       grid-template-columns: minmax(0, 1fr) 145px;
       gap: 22px;
-      align-items: start;
+      align-items: center;
     }
 
     #managerEmployeeCardMockup .home-weekdays,
@@ -2374,7 +2486,8 @@
       align-items: center;
       justify-content: center;
       gap: 5px;
-      margin-top: 16px;
+      margin-top: 0;
+      padding-top: 16px;
       color: var(--brand);
       font-size: 10px;
       font-weight: 700;
@@ -4289,9 +4402,9 @@
                 </div>
                 <div class="bonus-list">
                   <div class="bonus-row"><span>Бонусная программа</span><strong>ДМС 10.06.2026</strong><span></span></div>
-                  <div class="bonus-row"><span>Стоимость</span><strong>36 300</strong><button type="button" class="bonus-edit" aria-label="Изменить стоимость"><i data-lucide="pencil" aria-hidden="true"></i></button></div>
-                  <div class="bonus-row"><span>Выплачено</span><strong>27 225</strong><span></span></div>
-                  <div class="bonus-row"><span>Максимальный размер компенсации</span><strong>27 225</strong><span></span></div>
+                  <div class="bonus-row"><span>Стоимость</span><strong>1 300</strong><button type="button" class="bonus-edit" aria-label="Изменить стоимость"><i data-lucide="pencil" aria-hidden="true"></i></button></div>
+                  <div class="bonus-row"><span>Выплачено</span><strong>2 225</strong><span></span></div>
+                  <div class="bonus-row"><span>Максимальный размер компенсации</span><strong>2 225</strong><span></span></div>
                   <div class="bonus-row"><span>Выданная техника</span><strong>Нет</strong><button type="button" class="bonus-edit" aria-label="Изменить данные о технике"><i data-lucide="pencil" aria-hidden="true"></i></button></div>
                   <div class="bonus-row"><span>Компенсация обучения</span><strong>Нет</strong><button type="button" class="bonus-edit" aria-label="Изменить компенсацию обучения"><i data-lucide="pencil" aria-hidden="true"></i></button></div>
                 </div>
@@ -4398,12 +4511,15 @@
               <div class="home-photo" role="img" aria-label="Фото Анны Морозовой">АМ</div>
             </div>
 
-            <div class="home-profile-tabs" role="tablist" aria-label="Вкладки текущей карточки">
-              <button type="button" class="home-profile-tab active">Профиль</button>
-              <button type="button" class="home-profile-tab">Документы</button>
+            <div class="home-profile-tabs employee-section-tabs" role="tablist" aria-label="Разделы карточки сотрудника">
+              <button type="button" class="home-profile-tab active" id="employee-tab-profile" data-employee-tab="profile" role="tab" aria-selected="true" aria-controls="employee-panel-profile">Профиль</button>
+              <button type="button" class="home-profile-tab" id="employee-tab-workdays" data-employee-tab="workdays" role="tab" aria-selected="false" aria-controls="employee-panel-workdays">Раб. дни</button>
+              <button type="button" class="home-profile-tab" id="employee-tab-bonuses" data-employee-tab="bonuses" role="tab" aria-selected="false" aria-controls="employee-panel-bonuses">Бонусы</button>
+              <button type="button" class="home-profile-tab" id="employee-tab-vacations" data-employee-tab="vacations" role="tab" aria-selected="false" aria-controls="employee-panel-vacations">Отпуска</button>
+              <button type="button" class="home-profile-tab" id="employee-tab-documents" data-employee-tab="documents" role="tab" aria-selected="false" aria-controls="employee-panel-documents">Документы</button>
             </div>
 
-            <div class="home-profile-body">
+            <section class="home-profile-body employee-tab-panel" id="employee-panel-profile" data-employee-panel="profile" role="tabpanel" aria-labelledby="employee-tab-profile">
               <div class="home-org-title">Пиксель Плюс</div>
               <div class="home-org-lines">
                 <span>Внутренний департамент</span>
@@ -4431,7 +4547,62 @@
                 </div>
               </div>
               <div class="home-emergency">Экстренный: <strong>+7 900 •••-••-•• Контактное лицо</strong></div>
-            </div>
+            </section>
+
+            <section class="employee-tab-summary employee-tab-panel" id="employee-panel-workdays" data-employee-panel="workdays" role="tabpanel" aria-labelledby="employee-tab-workdays" hidden>
+              <strong>Рабочие дни</strong>
+              <span>Октябрь — 22 · Ноябрь — 20 · Декабрь — 22</span>
+              <span>Отсутствий и больничных в декабре нет.</span>
+            </section>
+
+            <section class="home-bonus-details employee-tab-panel" id="employee-panel-bonuses" data-employee-panel="bonuses" role="tabpanel" aria-labelledby="employee-tab-bonuses" aria-label="Бонусы сотрудника" hidden>
+              <div class="bonus-summary">
+                <div class="bonus-trophy"><i data-lucide="award" class="icon" aria-hidden="true"></i></div>
+                <div class="bonus-summary-copy">
+                  <span>Сотрудник месяца: Февраль 2026,</span>
+                  <span>Февраль 2022</span>
+                  <span>Номинаций: 57</span>
+                </div>
+              </div>
+              <div class="home-bonus-lines">
+                <div class="home-bonus-line"><span>Бонусная программа:</span><strong>ДМС 10.06.2026</strong></div>
+                <div class="home-bonus-line">
+                  <span>Стоимость:</span>
+                  <span class="home-bonus-value">
+                    <strong>36 300</strong>
+                    <button type="button" class="bonus-edit" aria-label="Изменить стоимость"><i data-lucide="pencil" aria-hidden="true"></i></button>
+                  </span>
+                </div>
+                <div class="home-bonus-line"><span>Выплачено:</span><strong>27 225</strong></div>
+                <div class="home-bonus-line"><span>Максимальный размер компенсации:</span><strong>27 225</strong></div>
+                <div class="home-bonus-line">
+                  <span>Выданная техника:</span>
+                  <span class="home-bonus-value">
+                    <strong>Нет</strong>
+                    <button type="button" class="bonus-edit" aria-label="Изменить данные о технике"><i data-lucide="pencil" aria-hidden="true"></i></button>
+                  </span>
+                </div>
+                <div class="home-bonus-line">
+                  <span>Компенсация обучения:</span>
+                  <span class="home-bonus-value">
+                    <button type="button" class="help-tip bonus-inline-help" aria-label="Как учитывается компенсация обучения" data-tooltip="Компенсация обучения показывается отдельно от бонусной программы и не уменьшает сумму выплаты."><i data-lucide="circle-help" aria-hidden="true"></i></button>
+                    <strong>Нет</strong>
+                    <button type="button" class="bonus-edit" aria-label="Изменить компенсацию обучения"><i data-lucide="pencil" aria-hidden="true"></i></button>
+                  </span>
+                </div>
+              </div>
+            </section>
+
+            <section class="employee-tab-summary employee-tab-panel" id="employee-panel-vacations" data-employee-panel="vacations" role="tabpanel" aria-labelledby="employee-tab-vacations" hidden>
+              <strong>Отпуска</strong>
+              <span>Остаток ежегодного отпуска: 14 дней.</span>
+              <span>Запланирован отпуск: 22–26 декабря.</span>
+            </section>
+
+            <section class="employee-tab-summary employee-tab-panel" id="employee-panel-documents" data-employee-panel="documents" role="tabpanel" aria-labelledby="employee-tab-documents" hidden>
+              <strong>Документы</strong>
+              <span>Личные данные и кадровые документы сотрудника.</span>
+            </section>
           </article>
 
           <article class="home-calendar-card" aria-label="Календарь">
@@ -4675,6 +4846,7 @@
                     <div class="axis-x">Потенциал</div>
                   </div>
                   <div class="matrix-note"><strong>Строки:</strong> высокая, средняя и низкая результативность в текущей роли.</div>
+                  <div class="prefill-row">
                     <div class="prefill-item"><strong>Результативность — предлагаемые источники</strong>KPI и выполнение плана. До запуска нужно утвердить перечень показателей, веса, пороги и период оценки.</div>
                     <div class="prefill-item"><strong>Потенциал — предлагаемые источники</strong>Данные 360. До запуска нужно утвердить используемые блоки, минимальное число оценок и пороги.</div>
                   </div>
@@ -5637,6 +5809,24 @@
 
       tabButtons.forEach((button) => {
         button.addEventListener("click", () => showPanel(button.dataset.tab));
+      });
+
+      const employeeTabButtons = Array.from(root.querySelectorAll("[data-employee-tab]"));
+      const employeeTabPanels = Array.from(root.querySelectorAll("[data-employee-panel]"));
+
+      function showEmployeePanel(name) {
+        employeeTabButtons.forEach((button) => {
+          const active = button.dataset.employeeTab === name;
+          button.classList.toggle("active", active);
+          button.setAttribute("aria-selected", String(active));
+        });
+        employeeTabPanels.forEach((panel) => {
+          panel.hidden = panel.dataset.employeePanel !== name;
+        });
+      }
+
+      employeeTabButtons.forEach((button) => {
+        button.addEventListener("click", () => showEmployeePanel(button.dataset.employeeTab));
       });
 
       root.querySelectorAll("[data-open-tab]").forEach((button) => {
