@@ -3213,6 +3213,492 @@
       }
     }
 
+    /* Manager workflow: employee list -> selected employee card */
+    #managerEmployeeCardMockup .workflow-page {
+      min-height: 1050px;
+      padding: 18px 20px 34px;
+      background: var(--bg);
+      overflow-x: clip;
+    }
+
+    #managerEmployeeCardMockup .workflow-layout {
+      display: grid;
+      grid-template-columns: 205px minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    #managerEmployeeCardMockup .workflow-main {
+      min-width: 0;
+    }
+
+    #managerEmployeeCardMockup [data-workflow-view][hidden] {
+      display: none !important;
+    }
+
+    #managerEmployeeCardMockup .wf-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    #managerEmployeeCardMockup .wf-title {
+      margin: 0;
+      font-size: 25px;
+      font-weight: 730;
+      letter-spacing: -0.025em;
+    }
+
+    #managerEmployeeCardMockup .wf-subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    #managerEmployeeCardMockup .wf-summary {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 11px;
+      margin-bottom: 13px;
+    }
+
+    #managerEmployeeCardMockup .wf-summary-link {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr) auto;
+      gap: 11px;
+      align-items: center;
+      min-height: 74px;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: var(--panel);
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    #managerEmployeeCardMockup .wf-summary-link:hover {
+      border-color: var(--brand);
+      background: var(--brand-soft);
+    }
+
+    #managerEmployeeCardMockup .wf-summary-link.urgent {
+      border-color: color-mix(in srgb, var(--warning) 42%, var(--line));
+      background: var(--warning-soft);
+    }
+
+    #managerEmployeeCardMockup .wf-summary-icon {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 9px;
+      background: var(--panel-soft);
+      color: var(--brand);
+    }
+
+    #managerEmployeeCardMockup .wf-summary-link.urgent .wf-summary-icon {
+      background: var(--panel);
+      color: var(--warning);
+    }
+
+    #managerEmployeeCardMockup .wf-summary-copy strong {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .wf-summary-copy span {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .wf-summary-arrow {
+      color: var(--brand);
+    }
+
+    #managerEmployeeCardMockup .wf-summary-count {
+      min-width: 30px;
+      height: 30px;
+      padding: 0 9px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      background: var(--warning);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 750;
+    }
+
+    #managerEmployeeCardMockup .wf-list-card {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--panel);
+      box-shadow: 0 2px 10px light-dark(rgba(28, 42, 56, .08), rgba(0, 0, 0, .22));
+    }
+
+    #managerEmployeeCardMockup .wf-list-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 15px 16px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    #managerEmployeeCardMockup .wf-list-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .wf-search {
+      margin-left: auto;
+      width: min(240px, 42%);
+      min-height: 36px;
+      padding: 0 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel-soft);
+      color: var(--text);
+      font-size: 11px;
+    }
+
+    #managerEmployeeCardMockup .wf-list-columns,
+    #managerEmployeeCardMockup .wf-employee-row {
+      display: grid;
+      grid-template-columns: 42px minmax(180px, 1.35fr) minmax(90px, .65fr) minmax(150px, 1fr) 72px;
+      gap: 12px;
+      align-items: center;
+      padding: 0 16px;
+    }
+
+    #managerEmployeeCardMockup .wf-list-columns {
+      min-height: 34px;
+      color: var(--muted);
+      background: var(--panel-soft);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+
+    #managerEmployeeCardMockup .wf-employee-row {
+      width: 100%;
+      min-height: 70px;
+      border: 0;
+      border-top: 1px solid color-mix(in srgb, var(--line) 64%, transparent);
+      background: var(--panel);
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .wf-employee-row:hover,
+    #managerEmployeeCardMockup .wf-employee-row.current {
+      background: var(--brand-soft);
+    }
+
+    #managerEmployeeCardMockup .wf-avatar {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--brand);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 750;
+    }
+
+    #managerEmployeeCardMockup .wf-person strong,
+    #managerEmployeeCardMockup .wf-vacation strong {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .wf-person span,
+    #managerEmployeeCardMockup .wf-vacation span {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    #managerEmployeeCardMockup .wf-city {
+      font-size: 11px;
+    }
+
+    #managerEmployeeCardMockup .wf-vacation em {
+      color: var(--brand);
+      font-style: normal;
+    }
+
+    #managerEmployeeCardMockup .wf-open {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 3px;
+      color: var(--brand);
+      font-size: 10px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    #managerEmployeeCardMockup .wf-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 11px;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      color: var(--brand);
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .wf-profile-card {
+      margin-bottom: 13px;
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--panel);
+      box-shadow: 0 2px 10px light-dark(rgba(28, 42, 56, .08), rgba(0, 0, 0, .22));
+    }
+
+    #managerEmployeeCardMockup .wf-profile-top {
+      display: grid;
+      grid-template-columns: 82px minmax(0, 1fr) auto;
+      gap: 15px;
+      align-items: center;
+    }
+
+    #managerEmployeeCardMockup .wf-profile-photo {
+      width: 82px;
+      height: 82px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      background:
+        radial-gradient(circle at 28% 20%, rgba(255,255,255,.35), transparent 28%),
+        var(--brand);
+      color: #fff;
+      font-size: 25px;
+      font-weight: 750;
+    }
+
+    #managerEmployeeCardMockup .wf-profile-name {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 730;
+      letter-spacing: -0.02em;
+    }
+
+    #managerEmployeeCardMockup .wf-profile-role {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    #managerEmployeeCardMockup .wf-profile-city {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .wf-manager-badge {
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: var(--panel-soft);
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .wf-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 9px;
+      margin-top: 15px;
+      padding-top: 15px;
+      border-top: 1px solid var(--line);
+    }
+
+    #managerEmployeeCardMockup .wf-meta-tile {
+      min-width: 0;
+      padding: 11px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel-soft);
+    }
+
+    #managerEmployeeCardMockup .wf-meta-tile > span {
+      display: block;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .035em;
+    }
+
+    #managerEmployeeCardMockup .wf-meta-tile strong {
+      display: block;
+      overflow-wrap: anywhere;
+      margin-top: 5px;
+      font-size: 10px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+
+    #managerEmployeeCardMockup .wf-meta-tile a,
+    #managerEmployeeCardMockup .wf-meta-tile button {
+      display: inline-block;
+      margin-top: 5px;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      color: var(--brand);
+      font-size: 10px;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .wf-vacation-strip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+      padding: 11px 12px;
+      border-radius: 8px;
+      background: var(--warning-soft);
+      color: var(--warning);
+      font-size: 10px;
+      line-height: 1.4;
+    }
+
+    #managerEmployeeCardMockup .wf-vacation-strip strong {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .wf-vacation-strip button {
+      margin-left: auto;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      color: var(--brand);
+      font-size: 10px;
+      font-weight: 700;
+      text-decoration: underline;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    #managerEmployeeCardMockup .wf-manager-card {
+      padding: 18px 20px 20px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--panel);
+      box-shadow: 0 2px 10px light-dark(rgba(28, 42, 56, .08), rgba(0, 0, 0, .22));
+    }
+
+    #managerEmployeeCardMockup .wf-manager-card .manager-addons {
+      padding: 0;
+      grid-column: auto;
+      overflow: visible;
+      background: transparent;
+      box-shadow: none;
+    }
+
+    @media (max-width: 900px) {
+      #managerEmployeeCardMockup .workflow-layout {
+        grid-template-columns: 1fr;
+      }
+
+      #managerEmployeeCardMockup .workflow-layout .home-nav {
+        display: none;
+      }
+
+      #managerEmployeeCardMockup .wf-list-columns {
+        display: none;
+      }
+
+      #managerEmployeeCardMockup .wf-employee-row {
+        grid-template-columns: 42px minmax(0, 1fr) auto;
+        padding: 12px 14px;
+      }
+
+      #managerEmployeeCardMockup .wf-city,
+      #managerEmployeeCardMockup .wf-vacation {
+        grid-column: 2;
+      }
+
+      #managerEmployeeCardMockup .wf-open {
+        grid-column: 3;
+        grid-row: 1 / span 3;
+      }
+
+      #managerEmployeeCardMockup .wf-meta-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 620px) {
+      #managerEmployeeCardMockup .workflow-page {
+        padding: 12px;
+      }
+
+      #managerEmployeeCardMockup .wf-summary,
+      #managerEmployeeCardMockup .wf-meta-grid {
+        grid-template-columns: 1fr;
+      }
+
+      #managerEmployeeCardMockup .wf-list-head,
+      #managerEmployeeCardMockup .wf-head {
+        flex-wrap: wrap;
+      }
+
+      #managerEmployeeCardMockup .wf-search {
+        width: 100%;
+        margin-left: 0;
+      }
+
+      #managerEmployeeCardMockup .wf-profile-top {
+        grid-template-columns: 68px minmax(0, 1fr);
+      }
+
+      #managerEmployeeCardMockup .wf-profile-photo {
+        width: 68px;
+        height: 68px;
+      }
+
+      #managerEmployeeCardMockup .wf-manager-badge {
+        grid-column: 1 / -1;
+        justify-self: start;
+      }
+
+      #managerEmployeeCardMockup .wf-vacation-strip {
+        align-items: flex-start;
+        flex-wrap: wrap;
+      }
+
+      #managerEmployeeCardMockup .wf-vacation-strip button {
+        width: 100%;
+        margin-left: 0;
+      }
+    }
+
     #managerEmployeeCardMockup .mock-help-tooltip {
       position: fixed;
       z-index: 2147483647;
@@ -3236,7 +3722,275 @@
   </style>
 
   <div class="single-mockup" aria-label="Карточка сотрудника для руководителя">
-    <section class="teampage-variant" data-variant="Карточка TEAM с расширением" aria-label="Текущая карточка TEAM с дополнительными блоками для руководителя">
+    <section class="workflow-variant" data-variant="Мои сотрудники → карточка" aria-label="Сценарий руководителя: список сотрудников и карточка выбранного сотрудника">
+      <div class="workflow-page">
+        <div class="workflow-layout">
+          <nav class="home-nav" aria-label="Навигация руководителя">
+            <button type="button" class="home-nav-item"><i data-lucide="house" class="icon" aria-hidden="true"></i>Главная</button>
+            <button type="button" class="home-nav-item active" data-workflow-list><i data-lucide="users-round" class="icon" aria-hidden="true"></i>Мои сотрудники<i data-lucide="chevron-right" class="icon chev" aria-hidden="true"></i></button>
+            <button type="button" class="home-nav-item"><i data-lucide="clipboard-check" class="icon" aria-hidden="true"></i>Опрос 360</button>
+            <button type="button" class="home-nav-item"><i data-lucide="target" class="icon" aria-hidden="true"></i>Цели и KPI<i data-lucide="chevron-right" class="icon chev" aria-hidden="true"></i></button>
+            <button type="button" class="home-nav-item"><i data-lucide="message-square-text" class="icon" aria-hidden="true"></i>Обратная связь<i data-lucide="chevron-right" class="icon chev" aria-hidden="true"></i></button>
+            <button type="button" class="home-nav-item"><i data-lucide="circle-dollar-sign" class="icon" aria-hidden="true"></i>Бонусы<i data-lucide="chevron-right" class="icon chev" aria-hidden="true"></i></button>
+            <button type="button" class="home-nav-item"><i data-lucide="palmtree" class="icon" aria-hidden="true"></i>Отпуск</button>
+            <button type="button" class="home-nav-item"><i data-lucide="graduation-cap" class="icon" aria-hidden="true"></i>Онбординг</button>
+            <button type="button" class="home-nav-item"><i data-lucide="map-pin" class="icon" aria-hidden="true"></i>Пиксель Плюс на карте</button>
+            <button type="button" class="home-nav-item"><i data-lucide="package-open" class="icon" aria-hidden="true"></i>Отправить курьера</button>
+            <button type="button" class="home-nav-item"><i data-lucide="calendar-range" class="icon" aria-hidden="true"></i>Производственный календарь</button>
+          </nav>
+
+          <main class="workflow-main">
+            <div data-workflow-view="list">
+              <div class="wf-head">
+                <div>
+                  <h1 class="wf-title">Мои сотрудники</h1>
+                  <p class="wf-subtitle">Выберите сотрудника, чтобы открыть карточку и посмотреть данные для управления отпусками</p>
+                </div>
+              </div>
+
+              <div class="wf-summary">
+                <a class="wf-summary-link urgent" href="https://team.pixelplus.ru/request/unconfirmedQuery.php" target="_blank" rel="noopener">
+                  <span class="wf-summary-icon"><i data-lucide="bell-ring" class="icon" aria-hidden="true"></i></span>
+                  <span class="wf-summary-copy"><strong>Неподтверждённые запросы</strong><span>Ждут подтверждения руководителя</span></span>
+                  <span class="wf-summary-count">3</span>
+                </a>
+                <a class="wf-summary-link" href="https://team.pixelplus.ru/absence/plan/" target="_blank" rel="noopener">
+                  <span class="wf-summary-icon"><i data-lucide="calendar-heart" class="icon" aria-hidden="true"></i></span>
+                  <span class="wf-summary-copy"><strong>Запланированные отпуска</strong><span>Открыть общий план отпусков команды</span></span>
+                  <i data-lucide="external-link" class="icon wf-summary-arrow" aria-hidden="true"></i>
+                </a>
+              </div>
+
+              <section class="wf-list-card" aria-label="Список подчинённых">
+                <div class="wf-list-head">
+                  <h2 class="wf-list-title">Список сотрудников</h2>
+                  <input class="wf-search" type="search" placeholder="Найти сотрудника" aria-label="Найти сотрудника">
+                </div>
+                <div class="wf-list-columns" aria-hidden="true">
+                  <span></span><span>Сотрудник</span><span>Город</span><span>Отпуск и остаток дней</span><span></span>
+                </div>
+
+                <button type="button" class="wf-employee-row current" data-open-employee data-current="true" data-name="Анна Морозова" data-initials="АМ" data-role="Senior SEO-специалист" data-city="Казань" data-email="a.morozova@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Запланирован отпуск 22–26 декабря" data-balance="Официальный остаток: 14 дней · неофициальный: 7 дней">
+                  <span class="wf-avatar">АМ</span>
+                  <span class="wf-person"><strong>Анна Морозова</strong><span>Senior SEO-специалист</span></span>
+                  <span class="wf-city">Казань</span>
+                  <span class="wf-vacation"><strong>22–26 декабря</strong><span>Официальный остаток: <em>14</em> · Неофициальный: <em>7</em></span></span>
+                  <span class="wf-open">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+                </button>
+
+                <button type="button" class="wf-employee-row" data-open-employee data-name="Алексей Орлов" data-initials="АО" data-role="SEO-специалист" data-city="Москва" data-email="a.orlov@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Отпуск не запланирован" data-balance="Официальный остаток: 12 дней · неофициальный: 5 дней">
+                  <span class="wf-avatar">АО</span>
+                  <span class="wf-person"><strong>Алексей Орлов</strong><span>SEO-специалист</span></span>
+                  <span class="wf-city">Москва</span>
+                  <span class="wf-vacation"><strong>Отпуск не запланирован</strong><span>Официальный остаток: <em>12</em> · Неофициальный: <em>5</em></span></span>
+                  <span class="wf-open">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+                </button>
+
+                <button type="button" class="wf-employee-row" data-open-employee data-name="Мария Волкова" data-initials="МВ" data-role="Аккаунт-менеджер" data-city="Ростов-на-Дону" data-email="m.volkova@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Запланирован отпуск 22–26 декабря" data-balance="Официальный остаток: 10 дней · неофициальный: 3 дня">
+                  <span class="wf-avatar">МВ</span>
+                  <span class="wf-person"><strong>Мария Волкова</strong><span>Аккаунт-менеджер</span></span>
+                  <span class="wf-city">Ростов-на-Дону</span>
+                  <span class="wf-vacation"><strong>22–26 декабря</strong><span>Официальный остаток: <em>10</em> · Неофициальный: <em>3</em></span></span>
+                  <span class="wf-open">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+                </button>
+
+                <button type="button" class="wf-employee-row" data-open-employee data-name="Игорь Белов" data-initials="ИБ" data-role="Младший SEO-специалист" data-city="Казань" data-email="i.belov@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Заявка на отпуск ждёт подтверждения" data-balance="Официальный остаток: 12 дней · неофициальный: 5 дней">
+                  <span class="wf-avatar">ИБ</span>
+                  <span class="wf-person"><strong>Игорь Белов</strong><span>Младший SEO-специалист</span></span>
+                  <span class="wf-city">Казань</span>
+                  <span class="wf-vacation"><strong>Ждёт подтверждения</strong><span>Официальный остаток: <em>12</em> · Неофициальный: <em>5</em></span></span>
+                  <span class="wf-open">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+                </button>
+
+                <button type="button" class="wf-employee-row" data-open-employee data-name="Ольга Соколова" data-initials="ОС" data-role="Менеджер проектов" data-city="Москва" data-email="o.sokolova@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Запланирован отпуск 11–15 января" data-balance="Официальный остаток: 18 дней · неофициальный: 7 дней">
+                  <span class="wf-avatar">ОС</span>
+                  <span class="wf-person"><strong>Ольга Соколова</strong><span>Менеджер проектов</span></span>
+                  <span class="wf-city">Москва</span>
+                  <span class="wf-vacation"><strong>11–15 января</strong><span>Официальный остаток: <em>18</em> · Неофициальный: <em>7</em></span></span>
+                  <span class="wf-open">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+                </button>
+
+                <button type="button" class="wf-employee-row" data-open-employee data-name="Дмитрий Лебедев" data-initials="ДЛ" data-role="SEO-аналитик" data-city="Самара" data-email="d.lebedev@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Отпуск не запланирован" data-balance="Официальный остаток: 14 дней · неофициальный: 0 дней">
+                  <span class="wf-avatar">ДЛ</span>
+                  <span class="wf-person"><strong>Дмитрий Лебедев</strong><span>SEO-аналитик</span></span>
+                  <span class="wf-city">Самара</span>
+                  <span class="wf-vacation"><strong>Отпуск не запланирован</strong><span>Официальный остаток: <em>14</em> · Неофициальный: <em>0</em></span></span>
+                  <span class="wf-open">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+                </button>
+              </section>
+            </div>
+
+            <div data-workflow-view="detail" hidden>
+              <button type="button" class="wf-back" data-back-to-list><i data-lucide="arrow-left" aria-hidden="true"></i>Мои сотрудники</button>
+
+              <article class="wf-profile-card">
+                <div class="wf-profile-top">
+                  <div class="wf-profile-photo" data-detail-initials>АМ</div>
+                  <div>
+                    <h2 class="wf-profile-name" data-detail-name>Анна Морозова</h2>
+                    <div class="wf-profile-role" data-detail-role>Senior SEO-специалист</div>
+                    <div class="wf-profile-city"><i data-lucide="map-pin" aria-hidden="true"></i><span data-detail-city>Казань</span></div>
+                  </div>
+                  <span class="wf-manager-badge">Сотрудник моей команды</span>
+                </div>
+
+                <div class="wf-meta-grid">
+                  <div class="wf-meta-tile">
+                    <span>Контакты</span>
+                    <strong><span data-detail-email>a.morozova@pixelplus.ru</span><br><span data-detail-phone>+7 900 •••-••-••</span></strong>
+                  </div>
+                  <div class="wf-meta-tile">
+                    <span>КПИ</span>
+                    <strong>Цели и показатели сотрудника</strong>
+                    <button type="button">Открыть цели и KPI</button>
+                  </div>
+                  <div class="wf-meta-tile">
+                    <span>Рабочая задача</span>
+                    <strong>Задачи сотрудника в Пиксель Плане</strong>
+                    <button type="button">Открыть задачу</button>
+                  </div>
+                  <div class="wf-meta-tile">
+                    <span>Мотивация</span>
+                    <strong>Файл мотивации сотрудника</strong>
+                    <button type="button">Открыть файл</button>
+                  </div>
+                </div>
+
+                <div class="wf-vacation-strip">
+                  <i data-lucide="palmtree" aria-hidden="true"></i>
+                  <span>Отпуск: <strong data-detail-vacation>Запланирован отпуск 22–26 декабря</strong><br><span data-detail-balance>Официальный остаток: 14 дней · неофициальный: 7 дней</span></span>
+                  <button type="button" data-detail-open="wf-vacations">Проверить остатки</button>
+                </div>
+              </article>
+
+              <section class="wf-manager-card" aria-label="Дополнительные данные сотрудника">
+                <div class="manager-addons">
+                  <div class="addons-head">
+                    <div>
+                      <div class="panel-title-row">
+                        <h2 class="addons-title">Дополнительные данные</h2>
+                        <button type="button" class="help-tip" aria-label="О дополнительных данных" data-tooltip="Компактная управленческая сводка по выбранному сотруднику. Основные данные профиля и календарь здесь не дублируются.">
+                          <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
+                        </button>
+                      </div>
+                      <p class="addons-subtitle">Только то, что помогает принимать решения по сотруднику</p>
+                    </div>
+                    <span class="addons-scope">Видно руководителю сотрудника</span>
+                  </div>
+
+                  <div class="summary-metrics extension-metrics">
+                    <button type="button" class="metric quick-metric" data-detail-open="wf-ninebox">
+                      <div class="metric-label">9-box · черновик</div>
+                      <div class="metric-value">— / —</div>
+                      <div class="metric-note">Методика не утверждена</div>
+                      <span class="metric-open">Описание методики <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+                    </button>
+                    <button type="button" class="metric quick-metric" data-detail-open="wf-survey360">
+                      <div class="metric-label">Опрос 360</div>
+                      <div class="metric-value">21,4</div>
+                      <div class="metric-note">из 25 баллов</div>
+                      <span class="metric-open">Открыть детали <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+                    </button>
+                    <div class="metric">
+                      <div class="metric-label metric-label-row">
+                        <span>Вовлечённость</span>
+                        <button type="button" class="help-tip" aria-label="Как считается вовлечённость" data-tooltip="Среднее по ответам сотрудника на опрос вовлечённости: сумма баллов делится на количество вопросов. Больше 4 — активно вовлечён.">
+                          <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
+                        </button>
+                      </div>
+                      <div class="metric-value engagement-inline">4,2 <small>/ 5</small></div>
+                      <div class="metric-note">активно вовлечён</div>
+                    </div>
+                  </div>
+
+                  <section class="quick-signals" aria-label="На что обратить внимание">
+                    <div class="quick-signals-head">
+                      <h3 class="quick-signals-title">На что обратить внимание</h3>
+                      <button type="button" class="help-tip" aria-label="О сигналах для руководителя" data-tooltip="Автоматические сигналы по срокам и статусам. Каждый сигнал содержит конкретное действие; это повод для нейтрального контакта.">
+                        <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
+                      </button>
+                    </div>
+                    <div class="quick-signal-list">
+                      <div class="quick-signal-item"><i data-lucide="circle-alert" aria-hidden="true"></i><div><strong>Один пропуск опроса</strong>Уточнить причину на ближайшем 1:1.</div></div>
+                      <div class="quick-signal-item info"><i data-lucide="clock" aria-hidden="true"></i><div><strong>NPS ждёт ответа</strong>Напомнить сотруднику до закрытия волны.</div></div>
+                    </div>
+                  </section>
+
+                  <div class="quick-grid">
+                    <button type="button" class="quick-card" data-detail-open="wf-surveys">
+                      <span class="quick-card-icon"><i data-lucide="clipboard-list" class="icon" aria-hidden="true"></i></span>
+                      <span class="quick-card-copy">
+                        <span class="quick-card-kicker">Прохождение опросов</span>
+                        <span class="quick-card-title">6 из 7 пройдено</span>
+                        <span class="quick-card-note">Пропущен пульс-опрос 2 · NPS ждёт ответа</span>
+                      </span>
+                      <span class="quick-card-action">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+                    </button>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <dialog class="card-detail" data-detail="wf-vacations" aria-labelledby="wf-vacations-title">
+              <div class="detail-head">
+                <div><h2 class="detail-title" id="wf-vacations-title">Остатки отпусков</h2><p class="detail-subtitle"><span data-detail-name>Анна Морозова</span> · данные для демонстрации</p></div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="vacation-balance">
+                  <div class="vacation-value"><span>Официальный отпуск</span><strong>14 дней</strong></div>
+                  <div class="vacation-value"><span>Неофициальный отпуск</span><strong>7 дней</strong></div>
+                </div>
+                <div class="usage-note"><i data-lucide="info" aria-hidden="true"></i><span><strong>Источник:</strong> фактический остаток дней сотрудника. Перед увольнением отдельно сверяются использованные дни, компенсация и удержания с кадровым учётом и бухгалтерией.</span></div>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="wf-ninebox" aria-labelledby="wf-ninebox-title">
+              <div class="detail-head">
+                <div><h2 class="detail-title" id="wf-ninebox-title">9-box: черновик методики</h2><p class="detail-subtitle">Оценка не используется до утверждения критериев и порогов</p></div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="usage-note"><i data-lucide="triangle-alert" aria-hidden="true"></i><span><strong>Почему пока нет оценки:</strong> не утверждены источники, веса и пороги. Сейчас это только принцип матрицы, без итоговой позиции сотрудника.</span></div>
+                <div class="prefill-row">
+                  <div class="prefill-item"><strong>Результативность — предлагаемые источники</strong>KPI и выполнение плана. Нужно утвердить показатели, веса, пороги и период.</div>
+                  <div class="prefill-item"><strong>Потенциал — предлагаемые источники</strong>Данные 360. Нужно утвердить используемые блоки, минимум оценок и пороги.</div>
+                </div>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="wf-survey360" aria-labelledby="wf-360-title">
+              <div class="detail-head">
+                <div><h2 class="detail-title" id="wf-360-title">Опрос 360</h2><p class="detail-subtitle">Последняя завершённая волна · ноябрь 2026</p></div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="score-360"><div class="score-360-value"><strong>21,4</strong><span>/ 25</span></div><div class="score-360-copy"><strong>Сильный результат</strong><span>Итоговый балл уже рассчитан системой и подтягивается автоматически.</span></div></div>
+                <div class="usage-note"><i data-lucide="message-circle-more" aria-hidden="true"></i><span><strong>Как использовать:</strong> на 1:1 опереться на сильные стороны и выбрать 1–2 зоны роста.</span></div>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="wf-surveys" aria-labelledby="wf-surveys-title">
+              <div class="detail-head">
+                <div><h2 class="detail-title" id="wf-surveys-title">Прохождение опросов</h2><p class="detail-subtitle">Статусы подтягиваются автоматически</p></div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="survey-list">
+                  <div class="survey-row"><div><div class="survey-name">Опрос 360</div><div class="survey-date">12.11.2026 · завершён</div></div><span class="survey-status ok">Пройден</span></div>
+                  <div class="survey-row"><div><div class="survey-name">Gallup Q12</div><div class="survey-date">Октябрь 2026 · завершён</div></div><span class="survey-status ok">Пройден</span></div>
+                  <div class="survey-row"><div><div class="survey-name">NPS</div><div class="survey-date">04.12.2026 · ожидается ответ</div></div><span class="survey-status wait">Ждёт</span></div>
+                  <div class="survey-row"><div><div class="survey-name">Пульс-опрос 2</div><div class="survey-date">Сентябрь 2026 · не завершён</div></div><span class="survey-status miss">Пропущен</span></div>
+                  <div class="survey-row"><div><div class="survey-name">Диагностика выгорания</div><div class="survey-date">Ноябрь 2026 · доступ только HR</div></div><span class="survey-status none">Скрыто</span></div>
+                </div>
+              </div>
+            </dialog>
+          </main>
+        </div>
+      </div>
+    </section>
+
+    <section class="teampage-variant" data-variant="Карточка TEAM с расширением" aria-label="Текущая карточка TEAM с дополнительными блоками для руководителя" hidden aria-hidden="true">
       <div class="teampage">
         <div class="teampage-layout">
           <nav class="home-nav" aria-label="Навигация личного кабинета">
@@ -4669,6 +5423,56 @@
 
       root.querySelectorAll("[data-open-tab]").forEach((button) => {
         button.addEventListener("click", () => showPanel(button.dataset.openTab));
+      });
+
+      const workflowPage = root.querySelector(".workflow-page");
+      const employeeListView = root.querySelector('[data-workflow-view="list"]');
+      const employeeDetailView = root.querySelector('[data-workflow-view="detail"]');
+      const employeeRows = Array.from(root.querySelectorAll("[data-open-employee]"));
+      const vacationDialog = root.querySelector('dialog[data-detail="wf-vacations"]');
+
+      function setDetailText(field, value) {
+        root.querySelectorAll(`[data-detail-${field}]`).forEach((element) => {
+          element.textContent = value || "";
+        });
+      }
+
+      function openEmployee(button) {
+        if (!employeeListView || !employeeDetailView) return;
+        employeeRows.forEach((row) => row.classList.toggle("current", row === button));
+        setDetailText("name", button.dataset.name);
+        setDetailText("initials", button.dataset.initials);
+        setDetailText("role", button.dataset.role);
+        setDetailText("city", button.dataset.city);
+        setDetailText("email", button.dataset.email);
+        setDetailText("phone", button.dataset.phone);
+        setDetailText("vacation", button.dataset.vacationState);
+        setDetailText("balance", button.dataset.balance);
+
+        const balanceMatch = (button.dataset.balance || "").match(/(\d+).*неофициальн[^\d]*(\d+)/i);
+        if (vacationDialog && balanceMatch) {
+          const values = vacationDialog.querySelectorAll(".vacation-value strong");
+          if (values[0]) values[0].textContent = `${balanceMatch[1]} дней`;
+          if (values[1]) values[1].textContent = `${balanceMatch[2]} дней`;
+        }
+
+        employeeListView.hidden = true;
+        employeeDetailView.hidden = false;
+        workflowPage?.scrollIntoView({ block: "start" });
+      }
+
+      function showEmployeeList() {
+        if (!employeeListView || !employeeDetailView) return;
+        employeeDetailView.hidden = true;
+        employeeListView.hidden = false;
+        workflowPage?.scrollIntoView({ block: "start" });
+      }
+
+      employeeRows.forEach((button) => {
+        button.addEventListener("click", () => openEmployee(button));
+      });
+      root.querySelectorAll("[data-back-to-list], [data-workflow-list]").forEach((button) => {
+        button.addEventListener("click", showEmployeeList);
       });
 
       const detailDialogs = new Map(
