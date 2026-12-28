@@ -3703,6 +3703,274 @@
       }
     }
 
+    #managerEmployeeCardMockup .wf-extras {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    #managerEmployeeCardMockup .wf-extra-card {
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr) auto;
+      gap: 10px;
+      align-items: center;
+      min-height: 62px;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .wf-extra-card:hover {
+      border-color: var(--brand);
+      background: var(--brand-soft);
+    }
+
+    #managerEmployeeCardMockup .wf-extra-icon {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 9px;
+      background: var(--brand-soft);
+      color: var(--brand);
+    }
+
+    #managerEmployeeCardMockup .wf-extra-card:hover .wf-extra-icon {
+      background: var(--panel);
+    }
+
+    #managerEmployeeCardMockup .wf-extra-copy strong {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .wf-extra-copy span {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    #managerEmployeeCardMockup .wf-extra-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      color: var(--brand);
+      font-size: 10px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    #managerEmployeeCardMockup .employee-calendar {
+      padding: 2px 2px 4px;
+    }
+
+    #managerEmployeeCardMockup .calendar-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: 18px;
+    }
+
+    #managerEmployeeCardMockup .calendar-stat-month strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .calendar-stat-month div {
+      margin-top: 5px;
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    #managerEmployeeCardMockup .cal-green {
+      color: light-dark(#4b8d31, #8ed272);
+      font-weight: 750;
+    }
+
+    #managerEmployeeCardMockup .cal-orange {
+      color: light-dark(#d8821b, #f0ae58);
+      font-weight: 750;
+    }
+
+    #managerEmployeeCardMockup .cal-blue {
+      color: light-dark(#4b77c5, #86b0ff);
+      font-weight: 750;
+    }
+
+    #managerEmployeeCardMockup .wf-cal-weekdays,
+    #managerEmployeeCardMockup .wf-cal-days {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    #managerEmployeeCardMockup .wf-cal-weekdays {
+      margin-bottom: 9px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 650;
+      text-align: center;
+    }
+
+    #managerEmployeeCardMockup .wf-cal-day {
+      min-height: 43px;
+      display: grid;
+      place-items: center;
+      border-radius: 7px;
+      color: var(--text);
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    #managerEmployeeCardMockup .wf-cal-day.weekend {
+      color: var(--brand);
+    }
+
+    #managerEmployeeCardMockup .wf-cal-day.filled {
+      background: var(--brand);
+      color: #fff;
+      font-weight: 650;
+    }
+
+    #managerEmployeeCardMockup .wf-cal-day.prev {
+      background: color-mix(in srgb, var(--brand) 72%, var(--panel));
+      color: #fff;
+    }
+
+    #managerEmployeeCardMockup .wf-cal-day.next {
+      color: color-mix(in srgb, var(--muted) 50%, transparent);
+    }
+
+    #managerEmployeeCardMockup .wf-cal-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      margin-top: 16px;
+      color: var(--brand);
+      font-size: 13px;
+      font-weight: 650;
+    }
+
+    #managerEmployeeCardMockup .wf-cal-nav button {
+      border: 0;
+      padding: 0;
+      background: transparent;
+      color: var(--brand);
+      font-weight: 700;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .bonus-summary {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      margin-bottom: 14px;
+      padding: 14px;
+      border-radius: 9px;
+      background: var(--panel-soft);
+    }
+
+    #managerEmployeeCardMockup .bonus-trophy {
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      border-radius: 9px;
+      background: light-dark(#fff3d5, #473a20);
+      color: light-dark(#c1811b, #f0bf5b);
+    }
+
+    #managerEmployeeCardMockup .bonus-trophy .icon {
+      width: 24px;
+      height: 24px;
+    }
+
+    #managerEmployeeCardMockup .bonus-summary-copy {
+      color: light-dark(#9a2424, #ff8b91);
+      font-size: 12px;
+      font-weight: 750;
+      line-height: 1.4;
+    }
+
+    #managerEmployeeCardMockup .bonus-summary-copy span {
+      display: block;
+    }
+
+    #managerEmployeeCardMockup .bonus-list {
+      display: grid;
+    }
+
+    #managerEmployeeCardMockup .bonus-row {
+      display: grid;
+      grid-template-columns: minmax(180px, .95fr) minmax(0, 1.05fr) auto;
+      gap: 12px;
+      align-items: center;
+      min-height: 42px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+    }
+
+    #managerEmployeeCardMockup .bonus-row:first-child {
+      border-top: 0;
+    }
+
+    #managerEmployeeCardMockup .bonus-row > span:first-child {
+      color: var(--muted);
+    }
+
+    #managerEmployeeCardMockup .bonus-row strong {
+      font-weight: 650;
+    }
+
+    #managerEmployeeCardMockup .bonus-edit {
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      border: 0;
+      border-radius: 7px;
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .bonus-edit:hover {
+      color: var(--brand);
+      background: var(--brand-soft);
+    }
+
+    @media (max-width: 620px) {
+      #managerEmployeeCardMockup .wf-extras,
+      #managerEmployeeCardMockup .calendar-stats {
+        grid-template-columns: 1fr;
+      }
+
+      #managerEmployeeCardMockup .bonus-row {
+        grid-template-columns: 1fr auto;
+      }
+
+      #managerEmployeeCardMockup .bonus-row > span:nth-child(2) {
+        grid-column: 1;
+      }
+
+      #managerEmployeeCardMockup .bonus-row .bonus-edit {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+      }
+    }
+
     #managerEmployeeCardMockup .mock-help-tooltip {
       position: fixed;
       z-index: 2147483647;
@@ -3726,7 +3994,7 @@
   </style>
 
   <div class="single-mockup" aria-label="Карточка сотрудника для руководителя">
-    <section class="workflow-variant" data-variant="Мои сотрудники → карточка" aria-label="Сценарий руководителя: список сотрудников и карточка выбранного сотрудника">
+    <section class="workflow-variant" data-variant="Мои сотрудники → карточка" aria-label="Сценарий руководителя: список сотрудников и карточка выбранного сотрудника" hidden aria-hidden="true">
       <div class="workflow-page">
         <div class="workflow-layout">
           <nav class="home-nav" aria-label="Навигация руководителя">
@@ -3774,7 +4042,7 @@
                   <span></span><span>Сотрудник</span><span>Город</span><span>Отпуск и остаток дней</span><span></span>
                 </div>
 
-                <button type="button" class="wf-employee-row current" data-open-employee data-current="true" data-name="Анна Морозова" data-initials="АМ" data-role="Senior SEO-специалист" data-city="Казань" data-email="a.morozova@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Запланирован отпуск 22–26 декабря" data-balance="Остаток ежегодного отпуска: 14 дней">
+                <button type="button" class="wf-employee-row current" data-open-employee data-current="true" data-name="Анна Морозова" data-initials="АМ" data-role="Senior SEO-специалист" data-city="Казань" data-email="a.morozova@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="запланирован отпуск 22–26 декабря" data-balance="Остаток ежегодного отпуска: 14 дней">
                   <span class="wf-avatar">АМ</span>
                   <span class="wf-person"><strong>Анна Морозова</strong><span>Senior SEO-специалист</span></span>
                   <span class="wf-city">Казань</span>
@@ -3782,7 +4050,7 @@
                   <span class="wf-open">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
                 </button>
 
-                <button type="button" class="wf-employee-row" data-open-employee data-name="Алексей Орлов" data-initials="АО" data-role="SEO-специалист" data-city="Москва" data-email="a.orlov@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Отпуск не запланирован" data-balance="Остаток ежегодного отпуска: 12 дней">
+                <button type="button" class="wf-employee-row" data-open-employee data-name="Алексей Орлов" data-initials="АО" data-role="SEO-специалист" data-city="Москва" data-email="a.orlov@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="не запланирован" data-balance="Остаток ежегодного отпуска: 12 дней">
                   <span class="wf-avatar">АО</span>
                   <span class="wf-person"><strong>Алексей Орлов</strong><span>SEO-специалист</span></span>
                   <span class="wf-city">Москва</span>
@@ -3790,7 +4058,7 @@
                   <span class="wf-open">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
                 </button>
 
-                <button type="button" class="wf-employee-row" data-open-employee data-name="Мария Волкова" data-initials="МВ" data-role="Аккаунт-менеджер" data-city="Ростов-на-Дону" data-email="m.volkova@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Запланирован отпуск 22–26 декабря" data-balance="Остаток ежегодного отпуска: 10 дней">
+                <button type="button" class="wf-employee-row" data-open-employee data-name="Мария Волкова" data-initials="МВ" data-role="Аккаунт-менеджер" data-city="Ростов-на-Дону" data-email="m.volkova@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="запланирован отпуск 22–26 декабря" data-balance="Остаток ежегодного отпуска: 10 дней">
                   <span class="wf-avatar">МВ</span>
                   <span class="wf-person"><strong>Мария Волкова</strong><span>Аккаунт-менеджер</span></span>
                   <span class="wf-city">Ростов-на-Дону</span>
@@ -3798,7 +4066,7 @@
                   <span class="wf-open">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
                 </button>
 
-                <button type="button" class="wf-employee-row" data-open-employee data-name="Игорь Белов" data-initials="ИБ" data-role="Младший SEO-специалист" data-city="Казань" data-email="i.belov@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Заявка на отпуск ждёт подтверждения" data-balance="Остаток ежегодного отпуска: 12 дней">
+                <button type="button" class="wf-employee-row" data-open-employee data-name="Игорь Белов" data-initials="ИБ" data-role="Младший SEO-специалист" data-city="Казань" data-email="i.belov@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="ждёт подтверждения заявки" data-balance="Остаток ежегодного отпуска: 12 дней">
                   <span class="wf-avatar">ИБ</span>
                   <span class="wf-person"><strong>Игорь Белов</strong><span>Младший SEO-специалист</span></span>
                   <span class="wf-city">Казань</span>
@@ -3806,7 +4074,7 @@
                   <span class="wf-open">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
                 </button>
 
-                <button type="button" class="wf-employee-row" data-open-employee data-name="Ольга Соколова" data-initials="ОС" data-role="Менеджер проектов" data-city="Москва" data-email="o.sokolova@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Запланирован отпуск 11–15 января" data-balance="Остаток ежегодного отпуска: 18 дней">
+                <button type="button" class="wf-employee-row" data-open-employee data-name="Ольга Соколова" data-initials="ОС" data-role="Менеджер проектов" data-city="Москва" data-email="o.sokolova@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="запланирован отпуск 11–15 января" data-balance="Остаток ежегодного отпуска: 18 дней">
                   <span class="wf-avatar">ОС</span>
                   <span class="wf-person"><strong>Ольга Соколова</strong><span>Менеджер проектов</span></span>
                   <span class="wf-city">Москва</span>
@@ -3814,7 +4082,7 @@
                   <span class="wf-open">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
                 </button>
 
-                <button type="button" class="wf-employee-row" data-open-employee data-name="Дмитрий Лебедев" data-initials="ДЛ" data-role="SEO-аналитик" data-city="Самара" data-email="d.lebedev@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="Отпуск не запланирован" data-balance="Остаток ежегодного отпуска: 14 дней">
+                <button type="button" class="wf-employee-row" data-open-employee data-name="Дмитрий Лебедев" data-initials="ДЛ" data-role="SEO-аналитик" data-city="Самара" data-email="d.lebedev@pixelplus.ru" data-phone="+7 900 •••-••-••" data-vacation-state="не запланирован" data-balance="Остаток ежегодного отпуска: 14 дней">
                   <span class="wf-avatar">ДЛ</span>
                   <span class="wf-person"><strong>Дмитрий Лебедев</strong><span>SEO-аналитик</span></span>
                   <span class="wf-city">Самара</span>
@@ -3844,13 +4112,13 @@
                     <strong><span data-detail-email>a.morozova@pixelplus.ru</span><br><span data-detail-phone>+7 900 •••-••-••</span></strong>
                   </div>
                   <div class="wf-meta-tile">
-                    <span>КПИ</span>
+                    <span>KPI</span>
                     <strong>Цели и показатели сотрудника</strong>
                     <button type="button">Открыть цели и KPI</button>
                   </div>
                   <div class="wf-meta-tile">
                     <span>Рабочая задача</span>
-                    <strong>Задачи сотрудника в Пиксель Плане</strong>
+                    <strong>Личная задача в Пиксель Плане</strong>
                     <button type="button">Открыть задачу</button>
                   </div>
                   <div class="wf-meta-tile">
@@ -3862,10 +4130,30 @@
 
                 <div class="wf-vacation-strip">
                   <i data-lucide="palmtree" aria-hidden="true"></i>
-                  <span>Отпуск: <strong data-detail-vacation>Запланирован отпуск 22–26 декабря</strong><br><span data-detail-balance>Остаток ежегодного отпуска: 14 дней</span></span>
+                  <span>Отпуск: <strong data-detail-vacation>запланирован отпуск 22–26 декабря</strong><br><span data-detail-balance>Остаток ежегодного отпуска: 14 дней</span></span>
                   <button type="button" data-detail-open="wf-vacations">Проверить остатки</button>
                 </div>
+
               </article>
+
+              <section class="wf-extras" aria-label="Календарь и бонусы сотрудника">
+                <button type="button" class="wf-extra-card" data-detail-open="wf-calendar">
+                  <span class="wf-extra-icon"><i data-lucide="calendar-days" class="icon" aria-hidden="true"></i></span>
+                  <span class="wf-extra-copy">
+                    <strong>Календарь сотрудника</strong>
+                    <span>Посещения, отпуска, больничные и отгулы</span>
+                  </span>
+                  <span class="wf-extra-action">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+                </button>
+                <button type="button" class="wf-extra-card" data-detail-open="wf-bonuses">
+                  <span class="wf-extra-icon"><i data-lucide="circle-dollar-sign" class="icon" aria-hidden="true"></i></span>
+                  <span class="wf-extra-copy">
+                    <strong>Бонусы</strong>
+                    <span>Программы, выплаты и компенсации</span>
+                  </span>
+                  <span class="wf-extra-action">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+                </button>
+              </section>
 
               <section class="wf-manager-card" aria-label="Дополнительные данные сотрудника">
                 <div class="manager-addons">
@@ -3873,18 +4161,17 @@
                     <div>
                       <div class="panel-title-row">
                         <h2 class="addons-title">Дополнительные данные</h2>
-                        <button type="button" class="help-tip" aria-label="О дополнительных данных" data-tooltip="Компактная управленческая сводка по выбранному сотруднику. Основные данные профиля и календарь здесь не дублируются.">
+                        <button type="button" class="help-tip" aria-label="О дополнительных данных" data-tooltip="Компактная управленческая сводка по выбранному сотруднику.">
                           <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
                         </button>
                       </div>
-                      <p class="addons-subtitle">Только то, что помогает принимать решения по сотруднику</p>
                     </div>
                     <span class="addons-scope">Видно руководителю сотрудника</span>
                   </div>
 
                   <div class="summary-metrics extension-metrics">
                     <button type="button" class="metric quick-metric" data-detail-open="wf-ninebox">
-                      <div class="metric-label">9-box · демо</div>
+                      <div class="metric-label">9 Box Grid</div>
                       <div class="metric-value">8 / 9</div>
                       <div class="metric-note">Потенциальный лидер</div>
                       <span class="metric-open">Открыть матрицу <i data-lucide="chevron-right" aria-hidden="true"></i></span>
@@ -3937,7 +4224,7 @@
 
             <dialog class="card-detail" data-detail="wf-vacations" aria-labelledby="wf-vacations-title">
               <div class="detail-head">
-                <div><h2 class="detail-title" id="wf-vacations-title">Остаток отпуска</h2><p class="detail-subtitle"><span data-detail-name>Анна Морозова</span> · данные для демонстрации</p></div>
+                <div><h2 class="detail-title" id="wf-vacations-title">Остаток отпуска</h2><p class="detail-subtitle"><span data-detail-name>Анна Морозова</span></p></div>
                 <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
               </div>
               <div class="detail-body">
@@ -3948,14 +4235,83 @@
               </div>
             </dialog>
 
+            <dialog class="card-detail" data-detail="wf-calendar" aria-labelledby="wf-calendar-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="wf-calendar-title">Календарь сотрудника</h2>
+                  <p class="detail-subtitle"><span data-detail-name>Анна Морозова</span> · посещения, отпуска, больничные и отгулы</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="employee-calendar">
+                  <div class="calendar-stats">
+                    <div class="calendar-stat-month">
+                      <strong>Ноябрь 2026</strong>
+                      <div>Раб. дней: <span class="cal-green">20</span> (20)</div>
+                      <div>Отгулы: <span class="cal-orange">0</span></div>
+                      <div>Из дома: <span class="cal-blue">0</span></div>
+                      <div>Больничные: <strong>0</strong></div>
+                    </div>
+                    <div class="calendar-stat-month">
+                      <strong>Декабрь 2026</strong>
+                      <div>Раб. дней: <span class="cal-green">22</span> (22)</div>
+                      <div>Отгулы: <span class="cal-orange">0</span></div>
+                      <div>Из дома: <span class="cal-blue">0</span></div>
+                      <div>Больничные: <strong>0</strong></div>
+                    </div>
+                  </div>
+
+                  <div class="wf-cal-weekdays" aria-hidden="true">
+                    <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+                  </div>
+                  <div class="wf-cal-days" aria-label="Календарь посещений и отсутствий за декабрь 2026">
+                    <span class="wf-cal-day prev">28</span><span class="wf-cal-day prev">29</span><span class="wf-cal-day prev">30</span><span class="wf-cal-day filled">1</span><span class="wf-cal-day filled">2</span><span class="wf-cal-day filled">3</span><span class="wf-cal-day filled">4</span>
+                    <span class="wf-cal-day filled">5</span><span class="wf-cal-day filled">6</span><span class="wf-cal-day filled">7</span><span class="wf-cal-day filled">8</span><span class="wf-cal-day filled">9</span><span class="wf-cal-day filled">10</span><span class="wf-cal-day filled">11</span>
+                    <span class="wf-cal-day">12</span><span class="wf-cal-day">13</span><span class="wf-cal-day">14</span><span class="wf-cal-day">15</span><span class="wf-cal-day">16</span><span class="wf-cal-day weekend">17</span><span class="wf-cal-day weekend">18</span>
+                    <span class="wf-cal-day">19</span><span class="wf-cal-day">20</span><span class="wf-cal-day">21</span><span class="wf-cal-day">22</span><span class="wf-cal-day">23</span><span class="wf-cal-day weekend">24</span><span class="wf-cal-day weekend">25</span>
+                    <span class="wf-cal-day">26</span><span class="wf-cal-day">27</span><span class="wf-cal-day">28</span><span class="wf-cal-day">29</span><span class="wf-cal-day">30</span><span class="wf-cal-day weekend">31</span><span class="wf-cal-day next">1</span>
+                  </div>
+                  <div class="wf-cal-nav"><span>‹</span><button type="button">Декабрь 2026</button><span>›</span></div>
+                </div>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="wf-bonuses" aria-labelledby="wf-bonuses-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="wf-bonuses-title">Бонусы</h2>
+                  <p class="detail-subtitle"><span data-detail-name>Анна Морозова</span> · программы, выплаты и компенсации</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="bonus-summary">
+                  <div class="bonus-trophy"><i data-lucide="award" class="icon" aria-hidden="true"></i></div>
+                  <div class="bonus-summary-copy">
+                    <span>Сотрудник месяца: Февраль 2026, Февраль 2022</span>
+                    <span>Номинаций: 57</span>
+                  </div>
+                </div>
+                <div class="bonus-list">
+                  <div class="bonus-row"><span>Бонусная программа</span><strong>ДМС 10.06.2026</strong><span></span></div>
+                  <div class="bonus-row"><span>Стоимость</span><strong>36 300</strong><button type="button" class="bonus-edit" aria-label="Изменить стоимость"><i data-lucide="pencil" aria-hidden="true"></i></button></div>
+                  <div class="bonus-row"><span>Выплачено</span><strong>27 225</strong><span></span></div>
+                  <div class="bonus-row"><span>Максимальный размер компенсации</span><strong>27 225</strong><span></span></div>
+                  <div class="bonus-row"><span>Выданная техника</span><strong>Нет</strong><button type="button" class="bonus-edit" aria-label="Изменить данные о технике"><i data-lucide="pencil" aria-hidden="true"></i></button></div>
+                  <div class="bonus-row"><span>Компенсация обучения</span><strong>Нет</strong><button type="button" class="bonus-edit" aria-label="Изменить компенсацию обучения"><i data-lucide="pencil" aria-hidden="true"></i></button></div>
+                </div>
+              </div>
+            </dialog>
+
             <dialog class="card-detail" data-detail="wf-ninebox" aria-labelledby="wf-ninebox-title">
               <div class="detail-head">
-                <div><h2 class="detail-title" id="wf-ninebox-title">9-box: пример заполнения</h2><p class="detail-subtitle">Демонстрационная позиция · методика и пороги пока не утверждены</p></div>
+                <div><h2 class="detail-title" id="wf-ninebox-title">9 Box Grid</h2><p class="detail-subtitle">Высокая результативность · средний потенциал</p></div>
                 <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
               </div>
               <div class="detail-body">
                 <section class="panel matrix-large">
-                  <div class="grid-layout" role="img" aria-label="Демонстрационная матрица 9-box. Выбрана ячейка «Потенциальный лидер»: высокая результативность и средний потенциал">
+                  <div class="grid-layout" role="img" aria-label="Матрица 9 Box Grid. Выбрана ячейка «Потенциальный лидер»: высокая результативность и средний потенциал">
                     <div class="grid-columns" aria-hidden="true"><span>Низкий потенциал</span><span>Средний потенциал</span><span>Высокий потенциал</span></div>
                     <div class="axis-y">Результат</div>
                     <div class="nine-grid">
@@ -3973,13 +4329,13 @@
                   </div>
                   <div class="matrix-note"><strong>Строки:</strong> высокая, средняя и низкая результативность в текущей роли.</div>
                   <div class="prefill-row">
-                    <div class="prefill-item"><strong>Результативность: 4,1 / 5 · высокая</strong>Случайное демо-значение. Источник для будущей методики — KPI и выполнение плана.</div>
-                    <div class="prefill-item"><strong>Потенциал: 4,0 / 5 · средний</strong>Случайное демо-значение. Источник для будущей методики — данные 360.</div>
+                    <div class="prefill-item"><strong>Результативность: 4,1 / 5 · высокая</strong>Источник для будущей методики — KPI и выполнение плана.</div>
+                    <div class="prefill-item"><strong>Потенциал: 4,0 / 5 · средний</strong>Источник для будущей методики — данные 360.</div>
                   </div>
-                  <div class="usage-note"><i data-lucide="triangle-alert" aria-hidden="true"></i><span><strong>Важно:</strong> позиция «Потенциальный лидер · 8 из 9» выбрана случайно для наглядности макета. Она не является утверждённой оценкой сотрудника: до запуска нужно определить источники, веса и пороги.</span></div>
+                  <div class="usage-note"><i data-lucide="triangle-alert" aria-hidden="true"></i><span><strong>Важно:</strong> до запуска нужно утвердить источники, веса и пороги расчёта позиции.</span></div>
                   <div class="grid-caption">
                     <div><strong>Потенциальный лидер · 8 из 9</strong><br>Высокая результативность, средний потенциал.</div>
-                    <span class="tag">Демо-значение</span>
+                    <span class="tag">Черновик методики</span>
                   </div>
                 </section>
               </div>
@@ -4016,12 +4372,12 @@
       </div>
     </section>
 
-    <section class="teampage-variant" data-variant="Карточка TEAM с расширением" aria-label="Текущая карточка TEAM с дополнительными блоками для руководителя" hidden aria-hidden="true">
+    <section class="teampage-variant" data-variant="Карточка TEAM с расширением" aria-label="Текущая карточка TEAM с дополнительными блоками для руководителя">
       <div class="teampage">
         <div class="teampage-layout">
           <nav class="home-nav" aria-label="Навигация личного кабинета">
-            <button type="button" class="home-nav-item"><i data-lucide="house" class="icon" aria-hidden="true"></i>Главная</button>
-            <button type="button" class="home-nav-item active"><i data-lucide="users-round" class="icon" aria-hidden="true"></i>Мои сотрудники<i data-lucide="chevron-right" class="icon chev" aria-hidden="true"></i></button>
+            <button type="button" class="home-nav-item active"><i data-lucide="house" class="icon" aria-hidden="true"></i>Главная</button>
+            <button type="button" class="home-nav-item"><i data-lucide="users-round" class="icon" aria-hidden="true"></i>Мои сотрудники<i data-lucide="chevron-right" class="icon chev" aria-hidden="true"></i></button>
             <button type="button" class="home-nav-item"><i data-lucide="clipboard-check" class="icon" aria-hidden="true"></i>Опрос 360</button>
             <button type="button" class="home-nav-item"><i data-lucide="target" class="icon" aria-hidden="true"></i>Цели и KPI<i data-lucide="chevron-right" class="icon chev" aria-hidden="true"></i></button>
             <button type="button" class="home-nav-item"><i data-lucide="message-square-text" class="icon" aria-hidden="true"></i>Обратная связь<i data-lucide="chevron-right" class="icon chev" aria-hidden="true"></i></button>
@@ -4066,7 +4422,7 @@
                 <div class="home-profile-row"><span>Руководитель</span><a href="#">Роман Герасимов</a></div>
                 <div class="home-profile-row"><span>Город</span><span>Казань</span></div>
                 <div class="home-profile-row"><span>Опрос 360</span><button type="button">Оценка по опросу</button></div>
-                <div class="home-profile-row"><span>КПИ сотрудника</span><button type="button">Перейти</button></div>
+                <div class="home-profile-row"><span>KPI сотрудника</span><button type="button">Перейти</button></div>
                 <div class="home-profile-row"><span>Рабочие задачи</span><button type="button">Открыть в Пиксель Плане</button></div>
                 <div class="home-profile-row"><span>Мотивация</span><button type="button">Открыть файл</button></div>
               </div>
@@ -4091,15 +4447,14 @@
             </div>
           </article>
 
-          <article class="home-calendar-card" aria-label="График отсутствий команды">
+          <article class="home-calendar-card" aria-label="Календарь">
             <div class="home-calendar-head">
-              <h2 class="home-calendar-title">График отсутствий</h2>
-              <button type="button" class="help-tip" aria-label="О графике отсутствий" data-tooltip="Источник: действующий график отсутствий TEAM. Здесь руководитель видит запланированные отпуска, отсутствия и государственные праздники команды. Полный график открывается по ссылке внизу.">
+              <h2 class="home-calendar-title">Календарь</h2>
+              <button type="button" class="help-tip" aria-label="О календаре" data-tooltip="Источник: действующий календарь TEAM. Здесь руководитель видит запланированные отсутствия и государственные праздники. Полный график открывается по ссылке внизу.">
                 <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
               </button>
-              <div class="home-calendar-pills" aria-label="Фильтры графика отсутствий">
+              <div class="home-calendar-pills" aria-label="Фильтры календаря">
                 <span class="home-calendar-pill active">Все</span>
-                <span class="home-calendar-pill muted">Отпуска</span>
                 <span class="home-calendar-pill muted">Отсутствия</span>
                 <span class="home-calendar-pill muted">Гос. праздники</span>
               </div>
@@ -4235,7 +4590,7 @@
 
             <div class="summary-metrics extension-metrics">
               <button type="button" class="metric quick-metric" data-detail-open="ninebox">
-                <div class="metric-label">9-box · черновик</div>
+                <div class="metric-label">9 Box Grid · черновик</div>
                 <div class="metric-value">— / —</div>
                 <div class="metric-note">Методика не утверждена</div>
                 <span class="metric-open">Описание методики <i data-lucide="chevron-right" aria-hidden="true"></i></span>
@@ -4290,8 +4645,8 @@
                   <div class="panel-head">
                     <div>
                       <div class="panel-title-row">
-                        <h3 class="panel-title">9-box: результат × потенциал</h3>
-                        <button type="button" class="help-tip" aria-label="Как читать 9-box" data-tooltip="Позиция предзаполняется автоматически: результативность — из KPI и выполнения плана, потенциал — из данных 360. Руководитель только подтверждает или корректирует её на калибровке.">
+                        <h3 class="panel-title">9 Box Grid: результат × потенциал</h3>
+                        <button type="button" class="help-tip" aria-label="Как читать 9 Box Grid" data-tooltip="Позиция предзаполняется автоматически: результативность — из KPI и выполнения плана, потенциал — из данных 360. Руководитель только подтверждает или корректирует её на калибровке.">
                           <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
                         </button>
                       </div>
@@ -4299,7 +4654,7 @@
                     </div>
                     <span class="prefill-status"><i data-lucide="sparkles" class="icon" aria-hidden="true"></i>Предзаполнено автоматически</span>
                   </div>
-                  <div class="grid-layout" role="img" aria-label="Матрица 9-box. Анна находится в ячейке «Звезда»: высокий результат и высокий потенциал">
+                  <div class="grid-layout" role="img" aria-label="Матрица 9 Box Grid. Анна находится в ячейке «Звезда»: высокий результат и высокий потенциал">
                     <div class="grid-columns" aria-hidden="true"><span>Низкий потенциал</span><span>Средний потенциал</span><span>Высокий потенциал</span></div>
                     <div class="axis-y">Результат</div>
                     <div class="nine-grid">
@@ -4442,7 +4797,7 @@
               <div class="detail-head">
                 <div>
                   <h2 class="detail-title" id="detail-vacations-title">Остатки отпусков</h2>
-                  <p class="detail-subtitle">Анна Морозова · данные для демонстрации</p>
+                  <p class="detail-subtitle">Анна Морозова</p>
                 </div>
                 <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
               </div>
@@ -4457,14 +4812,14 @@
             <dialog class="card-detail" data-detail="ninebox" aria-labelledby="detail-ninebox-title">
               <div class="detail-head">
                 <div>
-                  <h2 class="detail-title" id="detail-ninebox-title">9-box: черновик методики</h2>
+                  <h2 class="detail-title" id="detail-ninebox-title">9 Box Grid: черновик методики</h2>
                   <p class="detail-subtitle">Оценка не используется до утверждения критериев и порогов</p>
                 </div>
                 <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
               </div>
               <div class="detail-body">
                 <section class="panel matrix-large">
-                  <div class="grid-layout" role="img" aria-label="Принцип матрицы 9-box: результативность по строкам и потенциал по столбцам. Итоговая позиция сотрудника пока не рассчитывается">
+                  <div class="grid-layout" role="img" aria-label="Принцип матрицы 9 Box Grid: результативность по строкам и потенциал по столбцам. Итоговая позиция сотрудника пока не рассчитывается">
                     <div class="grid-columns" aria-hidden="true"><span>Низкий потенциал</span><span>Средний потенциал</span><span>Высокий потенциал</span></div>
                     <div class="axis-y">Результат</div>
                     <div class="nine-grid">
@@ -4628,7 +4983,7 @@
                   <div class="base-kv"><span>Руководитель</span><a href="#">Роман Герасимов</a></div>
                   <div class="base-kv"><span>Город</span><span>Казань</span></div>
                   <div class="base-kv"><span>Опрос 360</span><button type="button" class="base-link">Оценка по опросу <i data-lucide="external-link" aria-hidden="true"></i></button></div>
-                  <div class="base-kv"><span>КПИ сотрудника</span><button type="button" class="base-link">Открыть цели и KPI <i data-lucide="external-link" aria-hidden="true"></i></button></div>
+                  <div class="base-kv"><span>KPI сотрудника</span><button type="button" class="base-link">Открыть цели и KPI <i data-lucide="external-link" aria-hidden="true"></i></button></div>
                 </div>
                 <div class="base-section">
                   <div class="base-kv"><span>Работа</span><a href="#">a.morozova@pixelplus.ru</a></div>
@@ -4671,7 +5026,7 @@
 
                 <div class="summary-metrics extension-metrics">
                   <div class="metric">
-                    <div class="metric-label">9-box</div>
+                    <div class="metric-label">9 Box Grid</div>
                     <div class="metric-value">9 / 9</div>
                     <div class="metric-note">Звезда</div>
                   </div>
@@ -4698,8 +5053,8 @@
                       <div class="panel-head">
                         <div>
                           <div class="panel-title-row">
-                            <h3 class="panel-title">9-box: результат × потенциал</h3>
-                            <button type="button" class="help-tip" aria-label="Как читать 9-box" data-tooltip="Источник: оценка руководителя и калибровка с HR. Показывает результативность в текущей роли и потенциал. Матрица не рассчитывается автоматически из опросов.">
+                            <h3 class="panel-title">9 Box Grid: результат × потенциал</h3>
+                            <button type="button" class="help-tip" aria-label="Как читать 9 Box Grid" data-tooltip="Источник: оценка руководителя и калибровка с HR. Показывает результативность в текущей роли и потенциал. Матрица не рассчитывается автоматически из опросов.">
                               <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
                             </button>
                           </div>
@@ -4707,7 +5062,7 @@
                         </div>
                         <button type="button" class="panel-link">Изменить оценку</button>
                       </div>
-                      <div class="grid-layout" role="img" aria-label="Матрица 9-box. Анна находится в ячейке «Звезда»: высокий результат и высокий потенциал">
+                      <div class="grid-layout" role="img" aria-label="Матрица 9 Box Grid. Анна находится в ячейке «Звезда»: высокий результат и высокий потенциал">
                         <div class="grid-columns" aria-hidden="true">
                           <span>Низкий потенциал</span><span>Средний потенциал</span><span>Высокий потенциал</span>
                         </div>
@@ -4898,7 +5253,6 @@
                 <p class="page-subtitle">Профиль для руководителей и HR: результаты, потенциал, ценности и развитие</p>
               </div>
               <div class="page-actions">
-                <span class="demo-note"><i data-lucide="sparkles" class="icon" aria-hidden="true"></i> Демо-данные</span>
                 <button type="button" class="button"><i data-lucide="history" class="icon" aria-hidden="true"></i> История</button>
                 <button type="button" class="button primary"><i data-lucide="calendar-plus" class="icon" aria-hidden="true"></i> Запланировать 1:1</button>
               </div>
@@ -4923,7 +5277,7 @@
               </div>
               <div class="summary-metrics">
                 <div class="metric">
-                  <div class="metric-label">9-box</div>
+                  <div class="metric-label">9 Box Grid</div>
                   <div class="metric-value">9 / 9</div>
                   <div class="metric-note">Звезда</div>
                 </div>
@@ -4953,8 +5307,8 @@
                     <div class="panel-head">
                       <div>
                         <div class="panel-title-row">
-                          <h3 class="panel-title">9-box: результат × потенциал</h3>
-                          <button type="button" class="help-tip" aria-label="Как читать 9-box" data-tooltip="Источник: оценка руководителя и калибровка с HR. Показывает результативность в текущей роли и потенциал. Матрица не рассчитывается автоматически из опросов и обновляется в цикле оценки.">
+                          <h3 class="panel-title">9 Box Grid: результат × потенциал</h3>
+                          <button type="button" class="help-tip" aria-label="Как читать 9 Box Grid" data-tooltip="Источник: оценка руководителя и калибровка с HR. Показывает результативность в текущей роли и потенциал. Матрица не рассчитывается автоматически из опросов и обновляется в цикле оценки.">
                             <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
                           </button>
                         </div>
@@ -4962,7 +5316,7 @@
                       </div>
                       <button type="button" class="panel-link">Изменить оценку</button>
                     </div>
-                    <div class="grid-layout" role="img" aria-label="Матрица 9-box. Анна находится в ячейке «Звезда»: высокий результат и высокий потенциал">
+                    <div class="grid-layout" role="img" aria-label="Матрица 9 Box Grid. Анна находится в ячейке «Звезда»: высокий результат и высокий потенциал">
                       <div class="grid-columns" aria-hidden="true">
                         <span>Низкий потенциал</span><span>Средний потенциал</span><span>Высокий потенциал</span>
                       </div>
@@ -5317,12 +5671,12 @@
               <section class="panel matrix-large">
                 <div class="panel-head">
                   <div>
-                    <h3 class="panel-title">Позиция 9-box</h3>
+                    <h3 class="panel-title">Позиция 9 Box Grid</h3>
                     <p class="panel-subtitle">Результат × потенциал · калибровка 22.11.2026</p>
                   </div>
                   <span class="tag accent">9 / 9</span>
                 </div>
-                <div class="grid-layout" role="img" aria-label="Матрица 9-box с выделенной ячейкой «Звезда»">
+                <div class="grid-layout" role="img" aria-label="Матрица 9 Box Grid с выделенной ячейкой «Звезда»">
                   <div class="grid-columns" aria-hidden="true">
                     <span>Низкий потенциал</span><span>Средний потенциал</span><span>Высокий потенциал</span>
                   </div>
