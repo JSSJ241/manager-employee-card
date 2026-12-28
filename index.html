@@ -1357,7 +1357,7 @@
     }
 
     #managerEmployeeCardMockup .extension-metrics {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 8px;
       margin-bottom: 12px;
     }
@@ -1866,10 +1866,6 @@
     }
 
     @media (max-width: 1180px) {
-      #managerEmployeeCardMockup .extension-metrics {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
       #managerEmployeeCardMockup .extension-grid {
         grid-template-columns: 1fr;
       }
@@ -2373,6 +2369,19 @@
       text-decoration: underline;
     }
 
+    #managerEmployeeCardMockup .home-calendar-full-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      margin-top: 16px;
+      color: var(--brand);
+      font-size: 10px;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
     #managerEmployeeCardMockup .manager-addons {
       grid-column: 2 / 4;
       align-self: start;
@@ -2390,7 +2399,7 @@
 
     #managerEmployeeCardMockup .addons-title {
       margin: 0;
-      font-size: 17px;
+      font-size: 19px;
       font-weight: 700;
       letter-spacing: -0.015em;
     }
@@ -2398,7 +2407,7 @@
     #managerEmployeeCardMockup .addons-subtitle {
       margin: 4px 0 0;
       color: var(--muted);
-      font-size: 10px;
+      font-size: 11px;
     }
 
     #managerEmployeeCardMockup .addons-scope {
@@ -2407,9 +2416,230 @@
       border-radius: 999px;
       background: var(--panel-soft);
       color: var(--muted);
-      font-size: 9px;
+      font-size: 10px;
       font-weight: 700;
       white-space: nowrap;
+    }
+
+    #managerEmployeeCardMockup .reports-panel,
+    #managerEmployeeCardMockup .manager-actions-panel {
+      margin-bottom: 13px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: var(--panel);
+    }
+
+    #managerEmployeeCardMockup .subpanel-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 11px;
+    }
+
+    #managerEmployeeCardMockup .subpanel-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .subpanel-subtitle {
+      margin: 3px 0 0;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .subpanel-link {
+      margin-left: auto;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      color: var(--brand);
+      font-size: 10px;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .reports-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    #managerEmployeeCardMockup .report-person {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 34px minmax(0, 1fr) auto;
+      gap: 9px;
+      align-items: center;
+      padding: 9px 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .report-person:hover,
+    #managerEmployeeCardMockup .report-person.current {
+      border-color: color-mix(in srgb, var(--brand) 45%, var(--line));
+      background: var(--brand-soft);
+    }
+
+    #managerEmployeeCardMockup .report-avatar {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--brand);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 750;
+    }
+
+    #managerEmployeeCardMockup .report-copy {
+      min-width: 0;
+    }
+
+    #managerEmployeeCardMockup .report-copy strong {
+      display: block;
+      overflow: hidden;
+      font-size: 11px;
+      font-weight: 700;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    #managerEmployeeCardMockup .report-copy span {
+      display: block;
+      overflow: hidden;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 9px;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    #managerEmployeeCardMockup .report-meta {
+      text-align: right;
+      font-size: 9px;
+      line-height: 1.35;
+    }
+
+    #managerEmployeeCardMockup .report-meta em {
+      display: block;
+      color: var(--brand);
+      font-style: normal;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .manager-actions-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+    }
+
+    #managerEmployeeCardMockup .manager-action,
+    button.manager-action {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 34px minmax(0, 1fr) auto;
+      gap: 10px;
+      align-items: center;
+      min-height: 65px;
+      padding: 10px 11px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      color: var(--text);
+      text-align: left;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .manager-action:hover {
+      border-color: color-mix(in srgb, var(--brand) 45%, var(--line));
+      background: var(--brand-soft);
+    }
+
+    #managerEmployeeCardMockup .manager-action.urgent {
+      border-color: color-mix(in srgb, var(--warning) 42%, var(--line));
+      background: var(--warning-soft);
+    }
+
+    #managerEmployeeCardMockup .manager-action-icon {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      background: var(--panel-soft);
+      color: var(--brand);
+    }
+
+    #managerEmployeeCardMockup .manager-action.urgent .manager-action-icon {
+      background: var(--panel);
+      color: var(--warning);
+    }
+
+    #managerEmployeeCardMockup .manager-action-copy strong {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .manager-action-copy span {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    #managerEmployeeCardMockup .manager-action-count {
+      min-width: 28px;
+      height: 28px;
+      padding: 0 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      background: var(--warning);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    #managerEmployeeCardMockup .manager-action-arrow {
+      color: var(--brand);
+    }
+
+    #managerEmployeeCardMockup .vacation-balance {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    #managerEmployeeCardMockup .vacation-value {
+      padding: 14px;
+      border-radius: 9px;
+      background: var(--panel-soft);
+    }
+
+    #managerEmployeeCardMockup .vacation-value span {
+      display: block;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .vacation-value strong {
+      display: block;
+      margin-top: 4px;
+      font-size: 24px;
     }
 
     #managerEmployeeCardMockup .addons-grid {
@@ -2433,8 +2663,431 @@
     }
 
     #managerEmployeeCardMockup .manager-addons .panel {
+      padding: 18px;
       border-radius: 9px;
       box-shadow: none;
+    }
+
+    #managerEmployeeCardMockup .manager-addons .panel-title {
+      font-size: 15px;
+    }
+
+    #managerEmployeeCardMockup .manager-addons .panel-subtitle {
+      font-size: 11px;
+    }
+
+    #managerEmployeeCardMockup .manager-addons .survey-name {
+      font-size: 12px;
+    }
+
+    #managerEmployeeCardMockup .manager-addons .survey-date,
+    #managerEmployeeCardMockup .manager-addons .timeline-note {
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .manager-addons .timeline-title,
+    #managerEmployeeCardMockup .manager-addons .attention-item,
+    #managerEmployeeCardMockup .manager-addons .attention-item strong {
+      font-size: 11px;
+    }
+
+    #managerEmployeeCardMockup .manager-addons .extension-metrics .metric-label {
+      font-size: 11px;
+    }
+
+    #managerEmployeeCardMockup .manager-addons .extension-metrics .metric-value {
+      font-size: 22px;
+    }
+
+    #managerEmployeeCardMockup .manager-addons .extension-metrics .metric-note {
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .manager-addons .addons-grid > .stack:last-child > .panel:nth-child(1) {
+      order: 2;
+    }
+
+    #managerEmployeeCardMockup .manager-addons .addons-grid > .stack:last-child > .panel:nth-child(2) {
+      order: 3;
+    }
+
+    #managerEmployeeCardMockup .manager-addons .addons-grid > .stack:last-child > .panel:nth-child(3) {
+      order: 1;
+    }
+
+    #managerEmployeeCardMockup .addons-grid[hidden] {
+      display: none !important;
+    }
+
+    #managerEmployeeCardMockup button.metric {
+      width: 100%;
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup button.metric:hover {
+      border-color: color-mix(in srgb, var(--brand) 50%, var(--line));
+      background: var(--brand-soft);
+    }
+
+    #managerEmployeeCardMockup .metric-open {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 7px;
+      color: var(--brand);
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .quick-signals {
+      margin-bottom: 12px;
+      padding: 15px 16px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--panel);
+    }
+
+    #managerEmployeeCardMockup .quick-signals-head {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+
+    #managerEmployeeCardMockup .quick-signals-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .quick-signals-hint {
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .quick-signal-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    #managerEmployeeCardMockup .quick-signal-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 11px 12px;
+      border-radius: 9px;
+      background: var(--warning-soft);
+      color: var(--warning);
+      font-size: 11px;
+      line-height: 1.4;
+    }
+
+    #managerEmployeeCardMockup .quick-signal-item.info {
+      background: var(--info-soft);
+      color: var(--info);
+    }
+
+    #managerEmployeeCardMockup .quick-signal-item .icon {
+      width: 17px;
+      height: 17px;
+      flex: 0 0 auto;
+      margin-top: 1px;
+    }
+
+    #managerEmployeeCardMockup .quick-signal-item strong {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--text);
+      font-size: 11px;
+    }
+
+    #managerEmployeeCardMockup .quick-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      align-items: stretch;
+    }
+
+    #managerEmployeeCardMockup .quick-card {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr) auto;
+      gap: 12px;
+      align-items: center;
+      min-height: 108px;
+      padding: 15px 16px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--panel);
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .quick-card:hover {
+      border-color: color-mix(in srgb, var(--brand) 48%, var(--line));
+      background: var(--brand-soft);
+    }
+
+    #managerEmployeeCardMockup .quick-card-icon {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      color: var(--brand);
+      background: var(--brand-soft);
+    }
+
+    #managerEmployeeCardMockup .quick-card:hover .quick-card-icon {
+      background: var(--panel);
+    }
+
+    #managerEmployeeCardMockup .quick-card-icon .icon {
+      width: 21px;
+      height: 21px;
+    }
+
+    #managerEmployeeCardMockup .quick-card-copy {
+      min-width: 0;
+    }
+
+    #managerEmployeeCardMockup .quick-card-kicker {
+      display: block;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+
+    #managerEmployeeCardMockup .quick-card-title {
+      display: block;
+      margin-top: 3px;
+      font-size: 16px;
+      font-weight: 750;
+      letter-spacing: -0.015em;
+    }
+
+    #managerEmployeeCardMockup .quick-card-note {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 10px;
+      line-height: 1.4;
+    }
+
+    #managerEmployeeCardMockup .quick-card-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      color: var(--brand);
+      font-size: 10px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    #managerEmployeeCardMockup .card-detail {
+      width: min(720px, calc(100vw - 28px));
+      max-height: min(86vh, 820px);
+      padding: 0;
+      overflow: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--panel);
+      color: var(--text);
+      box-shadow: 0 24px 80px rgba(16, 24, 32, .3);
+    }
+
+    #managerEmployeeCardMockup .card-detail::backdrop {
+      background: rgba(20, 28, 36, .48);
+      backdrop-filter: blur(2px);
+    }
+
+    #managerEmployeeCardMockup .detail-head {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 17px 20px;
+      border-bottom: 1px solid var(--line);
+      background: var(--panel);
+    }
+
+    #managerEmployeeCardMockup .detail-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 750;
+      letter-spacing: -0.015em;
+    }
+
+    #managerEmployeeCardMockup .detail-subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    #managerEmployeeCardMockup .detail-close {
+      width: 38px;
+      height: 38px;
+      margin-left: auto;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: var(--panel-soft);
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    #managerEmployeeCardMockup .detail-close:hover {
+      color: var(--brand);
+      border-color: var(--brand);
+    }
+
+    #managerEmployeeCardMockup .detail-close .icon {
+      display: none;
+    }
+
+    #managerEmployeeCardMockup .detail-close::before {
+      content: "×";
+      font-size: 22px;
+      line-height: 1;
+      font-weight: 500;
+    }
+
+    #managerEmployeeCardMockup .detail-body {
+      padding: 18px 20px 22px;
+    }
+
+    #managerEmployeeCardMockup .detail-body > .panel {
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+
+    #managerEmployeeCardMockup .metric-label-row {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    #managerEmployeeCardMockup .metric-label-row .help-tip {
+      width: 18px;
+      height: 18px;
+    }
+
+    #managerEmployeeCardMockup .engagement-inline {
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
+    }
+
+    #managerEmployeeCardMockup .engagement-inline small {
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 600;
+    }
+
+    #managerEmployeeCardMockup .prefill-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    #managerEmployeeCardMockup .prefill-item {
+      padding: 9px 10px;
+      border-radius: 8px;
+      background: var(--info-soft);
+      color: var(--info);
+      font-size: 10px;
+      line-height: 1.35;
+    }
+
+    #managerEmployeeCardMockup .prefill-item strong {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--text);
+      font-size: 10px;
+    }
+
+    #managerEmployeeCardMockup .prefill-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 600;
+    }
+
+    #managerEmployeeCardMockup .usage-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      margin-top: 11px;
+      padding: 9px 10px;
+      border-radius: 8px;
+      background: var(--panel-soft);
+      color: var(--muted);
+      font-size: 10px;
+      line-height: 1.4;
+    }
+
+    #managerEmployeeCardMockup .usage-note strong {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    #managerEmployeeCardMockup .score-360 {
+      display: grid;
+      grid-template-columns: 106px minmax(0, 1fr);
+      gap: 14px;
+      align-items: center;
+    }
+
+    #managerEmployeeCardMockup .score-360-value {
+      min-height: 76px;
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      padding-top: 17px;
+      border-radius: 10px;
+      background: var(--success-soft);
+      color: var(--success);
+      font-variant-numeric: tabular-nums;
+    }
+
+    #managerEmployeeCardMockup .score-360-value strong {
+      font-size: 28px;
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+
+    #managerEmployeeCardMockup .score-360-value span {
+      margin-left: 3px;
+      font-size: 10px;
+      font-weight: 650;
+    }
+
+    #managerEmployeeCardMockup .score-360-copy strong {
+      display: block;
+      font-size: 12px;
+    }
+
+    #managerEmployeeCardMockup .score-360-copy span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 10px;
+      line-height: 1.4;
     }
 
     #managerEmployeeCardMockup .addons-materials {
@@ -2484,13 +3137,13 @@
       #managerEmployeeCardMockup .home-month-list {
         grid-template-columns: repeat(3, minmax(0, 1fr));
       }
-
-      #managerEmployeeCardMockup .addons-grid {
-        grid-template-columns: 1fr;
-      }
     }
 
     @media (max-width: 900px) {
+      #managerEmployeeCardMockup .addons-grid {
+        grid-template-columns: 1fr;
+      }
+
       #managerEmployeeCardMockup .teampage-layout {
         grid-template-columns: 190px minmax(0, 1fr);
       }
@@ -2501,6 +3154,11 @@
 
       #managerEmployeeCardMockup .manager-addons {
         grid-column: 2;
+      }
+
+      #managerEmployeeCardMockup .quick-grid,
+      #managerEmployeeCardMockup .quick-signal-list {
+        grid-template-columns: 1fr;
       }
     }
 
@@ -2539,6 +3197,41 @@
       #managerEmployeeCardMockup .addons-materials-grid {
         grid-template-columns: 1fr;
       }
+
+      #managerEmployeeCardMockup .reports-grid,
+      #managerEmployeeCardMockup .manager-actions-grid,
+      #managerEmployeeCardMockup .vacation-balance {
+        grid-template-columns: 1fr;
+      }
+
+      #managerEmployeeCardMockup .quick-card {
+        grid-template-columns: 40px minmax(0, 1fr);
+      }
+
+      #managerEmployeeCardMockup .quick-card-action {
+        grid-column: 2;
+      }
+    }
+
+    #managerEmployeeCardMockup .mock-help-tooltip {
+      position: fixed;
+      z-index: 2147483647;
+      max-width: 320px;
+      width: max-content;
+      padding: 10px 12px;
+      border: 1px solid var(--line-strong);
+      border-radius: 8px;
+      background: light-dark(#18212b, #f3f5f7);
+      color: light-dark(#ffffff, #18212b);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, .22);
+      font-size: 11px;
+      line-height: 1.45;
+      font-weight: 500;
+      pointer-events: none;
+    }
+
+    #managerEmployeeCardMockup .mock-help-tooltip[hidden] {
+      display: none !important;
     }
   </style>
 
@@ -2547,7 +3240,8 @@
       <div class="teampage">
         <div class="teampage-layout">
           <nav class="home-nav" aria-label="Навигация личного кабинета">
-            <button type="button" class="home-nav-item active"><i data-lucide="house" class="icon" aria-hidden="true"></i>Главная</button>
+            <button type="button" class="home-nav-item"><i data-lucide="house" class="icon" aria-hidden="true"></i>Главная</button>
+            <button type="button" class="home-nav-item active"><i data-lucide="users-round" class="icon" aria-hidden="true"></i>Мои сотрудники<i data-lucide="chevron-right" class="icon chev" aria-hidden="true"></i></button>
             <button type="button" class="home-nav-item"><i data-lucide="clipboard-check" class="icon" aria-hidden="true"></i>Опрос 360</button>
             <button type="button" class="home-nav-item"><i data-lucide="target" class="icon" aria-hidden="true"></i>Цели и KPI<i data-lucide="chevron-right" class="icon chev" aria-hidden="true"></i></button>
             <button type="button" class="home-nav-item"><i data-lucide="message-square-text" class="icon" aria-hidden="true"></i>Обратная связь<i data-lucide="chevron-right" class="icon chev" aria-hidden="true"></i></button>
@@ -2617,14 +3311,15 @@
             </div>
           </article>
 
-          <article class="home-calendar-card" aria-label="Существующий календарь TEAM">
+          <article class="home-calendar-card" aria-label="График отсутствий команды">
             <div class="home-calendar-head">
-              <h2 class="home-calendar-title">Календарь</h2>
-              <button type="button" class="help-tip" aria-label="О календаре" data-tooltip="Существующий календарь TEAM остаётся без изменений. Руководитель может видеть в нём рабочие отсутствия сотрудника, если это разрешено действующими правами.">
+              <h2 class="home-calendar-title">График отсутствий</h2>
+              <button type="button" class="help-tip" aria-label="О графике отсутствий" data-tooltip="Источник: действующий график отсутствий TEAM. Здесь руководитель видит запланированные отпуска, отсутствия и государственные праздники команды. Полный график открывается по ссылке внизу.">
                 <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
               </button>
-              <div class="home-calendar-pills" aria-label="Фильтры календаря">
+              <div class="home-calendar-pills" aria-label="Фильтры графика отсутствий">
                 <span class="home-calendar-pill active">Все</span>
+                <span class="home-calendar-pill muted">Отпуска</span>
                 <span class="home-calendar-pill muted">Отсутствия</span>
                 <span class="home-calendar-pill muted">Гос. праздники</span>
               </div>
@@ -2668,6 +3363,7 @@
                 </div>
               </div>
             </div>
+            <a class="home-calendar-full-link" href="https://team.pixelplus.ru/status/" target="_blank" rel="noopener">Открыть полный график отсутствий <i data-lucide="external-link" aria-hidden="true"></i></a>
           </article>
 
           <section class="manager-addons" aria-label="Дополнительные блоки для руководителя">
@@ -2684,43 +3380,144 @@
               <span class="addons-scope">Видно руководителю сотрудника</span>
             </div>
 
-            <div class="summary-metrics extension-metrics">
-              <div class="metric">
-                <div class="metric-label">9-box</div>
-                <div class="metric-value">9 / 9</div>
-                <div class="metric-note">Звезда</div>
+            <section class="reports-panel" aria-label="Список подчинённых">
+              <div class="subpanel-head">
+                <div>
+                  <h3 class="subpanel-title">Мои сотрудники</h3>
+                  <p class="subpanel-subtitle">Быстрый переход в карточки подчинённых</p>
+                </div>
+                <button type="button" class="subpanel-link">Показать всех · 8</button>
               </div>
-              <div class="metric">
+              <div class="reports-grid">
+                <button type="button" class="report-person current">
+                  <span class="report-avatar">АМ</span>
+                  <span class="report-copy"><strong>Анна Морозова</strong><span>Senior SEO-специалист</span></span>
+                  <span class="report-meta"><em>Открыта</em>сейчас</span>
+                </button>
+                <button type="button" class="report-person">
+                  <span class="report-avatar">АО</span>
+                  <span class="report-copy"><strong>Алексей Орлов</strong><span>SEO-специалист</span></span>
+                  <span class="report-meta"><em>В работе</em>онлайн</span>
+                </button>
+                <button type="button" class="report-person">
+                  <span class="report-avatar">МВ</span>
+                  <span class="report-copy"><strong>Мария Волкова</strong><span>Аккаунт-менеджер</span></span>
+                  <span class="report-meta"><em>Отпуск</em>22–26 дек</span>
+                </button>
+                <button type="button" class="report-person">
+                  <span class="report-avatar">ИБ</span>
+                  <span class="report-copy"><strong>Игорь Белов</strong><span>Младший SEO-специалист</span></span>
+                  <span class="report-meta"><em>В работе</em>удалённо</span>
+                </button>
+                <button type="button" class="report-person">
+                  <span class="report-avatar">ОС</span>
+                  <span class="report-copy"><strong>Ольга Соколова</strong><span>Менеджер проектов</span></span>
+                  <span class="report-meta"><em>В работе</em>онлайн</span>
+                </button>
+                <button type="button" class="report-person">
+                  <span class="report-avatar">ДЛ</span>
+                  <span class="report-copy"><strong>Дмитрий Лебедев</strong><span>SEO-аналитик</span></span>
+                  <span class="report-meta">Отсутствует 18–19 дек</span>
+                </button>
+              </div>
+            </section>
+
+            <section class="manager-actions-panel" aria-label="Быстрые переходы руководителя">
+              <div class="subpanel-head">
+                <div>
+                  <h3 class="subpanel-title">Быстрые переходы</h3>
+                  <p class="subpanel-subtitle">Регулярные задачи руководителя по отсутствиям и запросам</p>
+                </div>
+              </div>
+              <div class="manager-actions-grid">
+                <a class="manager-action urgent" href="https://team.pixelplus.ru/request/unconfirmedQuery.php" target="_blank" rel="noopener">
+                  <span class="manager-action-icon"><i data-lucide="bell-ring" class="icon" aria-hidden="true"></i></span>
+                  <span class="manager-action-copy"><strong>Неподтверждённые запросы</strong><span>Ждут подтверждения руководителя</span></span>
+                  <span class="manager-action-count">3</span>
+                </a>
+                <a class="manager-action" href="https://team.pixelplus.ru/absence/plan/" target="_blank" rel="noopener">
+                  <span class="manager-action-icon"><i data-lucide="calendar-heart" class="icon" aria-hidden="true"></i></span>
+                  <span class="manager-action-copy"><strong>Запланированные отпуска</strong><span>Открыть план отпусков команды</span></span>
+                  <i data-lucide="external-link" class="icon manager-action-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="manager-action" href="https://team.pixelplus.ru/status/" target="_blank" rel="noopener">
+                  <span class="manager-action-icon"><i data-lucide="calendar-days" class="icon" aria-hidden="true"></i></span>
+                  <span class="manager-action-copy"><strong>График отсутствий</strong><span>Открыть статусы команды</span></span>
+                  <i data-lucide="external-link" class="icon manager-action-arrow" aria-hidden="true"></i>
+                </a>
+                <button type="button" class="manager-action" data-detail-open="vacations">
+                  <span class="manager-action-icon"><i data-lucide="calendar-clock" class="icon" aria-hidden="true"></i></span>
+                  <span class="manager-action-copy"><strong>Остатки отпусков</strong><span>Официальные и неофициальные дни</span></span>
+                  <span class="report-meta"><em>14 / 7</em>дней</span>
+                </button>
+              </div>
+            </section>
+
+            <div class="summary-metrics extension-metrics">
+              <button type="button" class="metric quick-metric" data-detail-open="ninebox">
+                <div class="metric-label">9-box · черновик</div>
+                <div class="metric-value">— / —</div>
+                <div class="metric-note">Методика не утверждена</div>
+                <span class="metric-open">Описание методики <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+              </button>
+              <button type="button" class="metric quick-metric" data-detail-open="survey360">
                 <div class="metric-label">Опрос 360</div>
                 <div class="metric-value">21,4</div>
                 <div class="metric-note">из 25 баллов</div>
-              </div>
+                <span class="metric-open">Открыть детали <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+              </button>
               <div class="metric">
-                <div class="metric-label">Вовлечённость</div>
-                <div class="metric-value">4,2</div>
+                <div class="metric-label metric-label-row">
+                  <span>Вовлечённость</span>
+                  <button type="button" class="help-tip" aria-label="Как считается вовлечённость" data-tooltip="Среднее по ответам сотрудника на опрос вовлечённости: сумма баллов делится на количество вопросов. Больше 4 — активно вовлечён.">
+                    <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <div class="metric-value engagement-inline">4,2 <small>/ 5</small></div>
                 <div class="metric-note">активно вовлечён</div>
-              </div>
-              <div class="metric">
-                <div class="metric-label">Опросы</div>
-                <div class="metric-value">86%</div>
-                <div class="metric-note">за последние 6 волн</div>
               </div>
             </div>
 
-            <div class="addons-grid">
+            <section class="quick-signals" aria-label="На что обратить внимание">
+              <div class="quick-signals-head">
+                <h3 class="quick-signals-title">На что обратить внимание</h3>
+                <button type="button" class="help-tip" aria-label="О сигналах для руководителя" data-tooltip="Автоматические сигналы по срокам и статусам. Каждый сигнал содержит конкретное действие; это повод для нейтрального контакта, а не кадровое решение.">
+                  <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
+                </button>
+                <span class="quick-signals-hint">Не больше 2–3 сигналов, каждый с действием</span>
+              </div>
+              <div class="quick-signal-list">
+                <div class="quick-signal-item"><i data-lucide="circle-alert" aria-hidden="true"></i><div><strong>Один пропуск опроса</strong>Уточнить причину на ближайшем 1:1.</div></div>
+                <div class="quick-signal-item info"><i data-lucide="clock" aria-hidden="true"></i><div><strong>NPS ждёт ответа</strong>Напомнить сотруднику до закрытия волны.</div></div>
+              </div>
+            </section>
+
+            <div class="quick-grid">
+              <button type="button" class="quick-card" data-detail-open="surveys">
+                <span class="quick-card-icon"><i data-lucide="clipboard-list" class="icon" aria-hidden="true"></i></span>
+                <span class="quick-card-copy">
+                  <span class="quick-card-kicker">Прохождение опросов</span>
+                  <span class="quick-card-title">6 из 7 пройдено</span>
+                  <span class="quick-card-note">Пропущен пульс-опрос 2 · NPS ждёт ответа</span>
+                </span>
+                <span class="quick-card-action">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+              </button>
+            </div>
+
+            <div class="addons-grid" hidden aria-hidden="true">
               <div class="stack">
                 <section class="panel matrix-large">
                   <div class="panel-head">
                     <div>
                       <div class="panel-title-row">
                         <h3 class="panel-title">9-box: результат × потенциал</h3>
-                        <button type="button" class="help-tip" aria-label="Как читать 9-box" data-tooltip="Источник: оценка руководителя и калибровка с HR. Показывает результативность в текущей роли и потенциал. Не рассчитывается автоматически из опросов.">
+                        <button type="button" class="help-tip" aria-label="Как читать 9-box" data-tooltip="Позиция предзаполняется автоматически: результативность — из KPI и выполнения плана, потенциал — из данных 360. Руководитель только подтверждает или корректирует её на калибровке.">
                           <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
                         </button>
                       </div>
-                      <p class="panel-subtitle">Оценка руководителя и HR, 22 ноября 2026</p>
+                      <p class="panel-subtitle">Предварительный расчёт на 22 ноября 2026</p>
                     </div>
-                    <button type="button" class="panel-link">Изменить оценку</button>
+                    <span class="prefill-status"><i data-lucide="sparkles" class="icon" aria-hidden="true"></i>Предзаполнено автоматически</span>
                   </div>
                   <div class="grid-layout" role="img" aria-label="Матрица 9-box. Анна находится в ячейке «Звезда»: высокий результат и высокий потенциал">
                     <div class="grid-columns" aria-hidden="true"><span>Низкий потенциал</span><span>Средний потенциал</span><span>Высокий потенциал</span></div>
@@ -2739,6 +3536,11 @@
                     <div class="axis-x">Потенциал</div>
                   </div>
                   <div class="matrix-note"><strong>Строки:</strong> высокая, средняя и низкая результативность в текущей роли.</div>
+                  <div class="prefill-row">
+                    <div class="prefill-item"><strong>Результат — из KPI и выполнения плана</strong>Система рассчитывает результативность в текущей роли.</div>
+                    <div class="prefill-item"><strong>Потенциал — из данных 360</strong>Система рассчитывает готовность к расширению роли.</div>
+                  </div>
+                  <div class="usage-note"><i data-lucide="mouse-pointer-click" aria-hidden="true"></i><span><strong>Что делает руководитель:</strong> на плановой калибровке подтверждает позицию или вносит правку. Постоянно заполнять матрицу не нужно.</span></div>
                   <div class="grid-caption">
                     <div><strong>«Звезда» · высокий результат · высокий потенциал</strong><br>Готова к роли эксперта-лидера и расширению зоны ответственности.</div>
                     <span class="tag accent">Кандидат в кадровый резерв</span>
@@ -2746,31 +3548,26 @@
                 </section>
 
                 <section class="panel">
-                  <div class="panel-head engagement-head">
+                  <div class="panel-head">
                     <div>
                       <div class="panel-title-row">
-                        <h3 class="panel-title">Вовлечённость</h3>
-                        <button type="button" class="help-tip" aria-label="Как считается вовлечённость" data-tooltip="Источник: ответы сотрудника на опрос вовлечённости. Балл — сумма баллов по всем вопросам, делённая на количество вопросов.">
+                        <h3 class="panel-title">Опрос 360</h3>
+                        <button type="button" class="help-tip" aria-label="Об опросе 360" data-tooltip="Балл подтягивается автоматически из последней завершённой волны опроса 360. Руководитель не заполняет его вручную.">
                           <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
                         </button>
                       </div>
-                      <p class="panel-subtitle">Средний балл по ответам · последняя волна</p>
+                      <p class="panel-subtitle">Последняя завершённая волна · ноябрь 2026</p>
                     </div>
-                    <span class="tag accent">Активно вовлечён</span>
+                    <span class="tag accent">Оценка команды</span>
                   </div>
-                  <div class="engagement">
-                    <div class="engagement-score"><strong>4,2</strong><span>/ 5</span></div>
-                    <div>
-                      <div class="engagement-scale" role="img" aria-label="Шкала вовлечённости от 1 до 5. Результат 4,2 означает: активно вовлечён">
-                        <span class="scale-segment critical">до 2</span>
-                        <span class="scale-segment low">2–3</span>
-                        <span class="scale-segment mid">3–3,5</span>
-                        <span class="scale-segment good">3,5–4</span>
-                        <span class="scale-segment active">4+</span>
-                      </div>
-                      <div class="engagement-formula"><strong>Как считается:</strong> сумма баллов по всем вопросам ÷ количество вопросов. Итог округляется до одного знака.</div>
+                  <div class="score-360">
+                    <div class="score-360-value"><strong>21,4</strong><span>/ 25</span></div>
+                    <div class="score-360-copy">
+                      <strong>Сильный результат</strong>
+                      <span>Итоговый балл уже рассчитан в системе по ответам участников опроса.</span>
                     </div>
                   </div>
+                  <div class="usage-note"><i data-lucide="message-circle-more" aria-hidden="true"></i><span><strong>Как использовать:</strong> на 1:1 опереться на сильные стороны и выбрать 1–2 зоны роста для обсуждения.</span></div>
                 </section>
               </div>
 
@@ -2795,6 +3592,7 @@
                     <div class="survey-row"><div><div class="survey-name">Пульс-опрос 2</div><div class="survey-date">Сентябрь 2026 · не завершён</div></div><span class="survey-status miss">Пропущен</span></div>
                     <div class="survey-row"><div><div class="survey-name">Диагностика выгорания</div><div class="survey-date">Ноябрь 2026 · доступ только HR</div></div><span class="survey-status none">Скрыто</span></div>
                   </div>
+                  <div class="usage-note"><i data-lucide="clipboard-check" aria-hidden="true"></i><span><strong>Как использовать:</strong> увидеть пропущенные волны и уточнить причину на ближайшем 1:1. Статусы обновляются автоматически.</span></div>
                 </section>
 
                 <section class="panel">
@@ -2808,13 +3606,14 @@
                       </div>
                       <p class="panel-subtitle">Текущий цикл 1:1 и ИПР</p>
                     </div>
-                    <button type="button" class="button primary" style="min-height:32px;padding:0 10px"><i data-lucide="clipboard-plus" class="icon" aria-hidden="true"></i>Поставить ИПР</button>
+                    <span class="tag accent">ИПР уже ведётся</span>
                   </div>
                   <div class="timeline">
                     <div class="timeline-item"><div class="timeline-date">14.11.26</div><div class="timeline-rail"><span class="timeline-dot"></span></div><div><div class="timeline-title">1:1 о развитии проведён</div><div class="timeline-note">Цель: расширение ответственности</div></div></div>
                     <div class="timeline-item"><div class="timeline-date">18.11.26</div><div class="timeline-rail"><span class="timeline-dot"></span></div><div><div class="timeline-title">ИПР обновлён</div><div class="timeline-note">2 шага · 1 из 2 в работе</div></div></div>
                     <div class="timeline-item"><div class="timeline-date">18.02.27</div><div class="timeline-rail"><span class="timeline-dot"></span></div><div><div class="timeline-title">Проверка прогресса</div><div class="timeline-note">Цель — роль Senior+ / Lead</div></div></div>
                   </div>
+                  <div class="usage-note"><i data-lucide="eye" aria-hidden="true"></i><span><strong>Условие показа:</strong> блок появляется только при наличии активного ИПР. Если ИПР не ведётся, он не создаёт руководителю дополнительную задачу.</span></div>
                 </section>
 
                 <section class="panel">
@@ -2858,6 +3657,118 @@
                 </button>
               </div>
             </div>
+
+            <dialog class="card-detail" data-detail="vacations" aria-labelledby="detail-vacations-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="detail-vacations-title">Остатки отпусков</h2>
+                  <p class="detail-subtitle">Анна Морозова · данные для демонстрации</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="vacation-balance">
+                  <div class="vacation-value"><span>Официальный отпуск</span><strong>14 дней</strong></div>
+                  <div class="vacation-value"><span>Неофициальный отпуск</span><strong>7 дней</strong></div>
+                </div>
+                <div class="usage-note"><i data-lucide="info" aria-hidden="true"></i><span><strong>Источник:</strong> фактический остаток дней сотрудника. Перед увольнением нужно отдельно сверить использованные дни, компенсацию и удержания с кадровым учётом и бухгалтерией.</span></div>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="ninebox" aria-labelledby="detail-ninebox-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="detail-ninebox-title">9-box: черновик методики</h2>
+                  <p class="detail-subtitle">Оценка не используется до утверждения критериев и порогов</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <section class="panel matrix-large">
+                  <div class="grid-layout" role="img" aria-label="Принцип матрицы 9-box: результативность по строкам и потенциал по столбцам. Итоговая позиция сотрудника пока не рассчитывается">
+                    <div class="grid-columns" aria-hidden="true"><span>Низкий потенциал</span><span>Средний потенциал</span><span>Высокий потенциал</span></div>
+                    <div class="axis-y">Результат</div>
+                    <div class="nine-grid">
+                      <div class="grid-cell expert"><span class="grid-cell-label">Надёжный эксперт</span></div>
+                      <div class="grid-cell growth"><span class="grid-cell-label">Потенциальный лидер</span></div>
+                      <div class="grid-cell star"><span class="grid-cell-label">Звезда</span></div>
+                      <div class="grid-cell stable"><span class="grid-cell-label">Стабильный исполнитель</span></div>
+                      <div class="grid-cell core"><span class="grid-cell-label">Ядро</span></div>
+                      <div class="grid-cell uneven"><span class="grid-cell-label">Высокий потенциал, средняя отдача</span></div>
+                      <div class="grid-cell risk"><span class="grid-cell-label">Зона риска</span></div>
+                      <div class="grid-cell potential-gap"><span class="grid-cell-label">Не реализует потенциал</span></div>
+                      <div class="grid-cell ready"><span class="grid-cell-label">Потенциал без результатов</span></div>
+                    </div>
+                    <div class="axis-x">Потенциал</div>
+                  </div>
+                  <div class="matrix-note"><strong>Строки:</strong> высокая, средняя и низкая результативность в текущей роли.</div>
+                  <div class="usage-note"><i data-lucide="triangle-alert" aria-hidden="true"></i><span><strong>Почему пока нет оценки:</strong> в прототипе не утверждены источники, веса и пороги. Сейчас это только визуальный принцип матрицы, без итоговой позиции сотрудника.</span></div>
+                  <div class="prefill-row">
+                    <div class="prefill-item"><strong>Результативность — предлагаемые источники</strong>KPI и выполнение плана. До запуска нужно утвердить перечень показателей, веса, пороги и период оценки.</div>
+                    <div class="prefill-item"><strong>Потенциал — предлагаемые источники</strong>Данные 360. До запуска нужно утвердить используемые блоки, минимальное число оценок и пороги.</div>
+                  </div>
+                  <div class="usage-note"><i data-lucide="mouse-pointer-click" aria-hidden="true"></i><span><strong>Предлагаемый процесс:</strong> после утверждения методики система предзаполняет позицию, а руководитель только подтверждает или корректирует её на плановой калибровке.</span></div>
+                </section>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="survey360" aria-labelledby="detail-360-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="detail-360-title">Опрос 360</h2>
+                  <p class="detail-subtitle">Последняя завершённая волна · ноябрь 2026</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="score-360">
+                  <div class="score-360-value"><strong>21,4</strong><span>/ 25</span></div>
+                  <div class="score-360-copy">
+                    <strong>Сильный результат</strong>
+                    <span>Итоговый балл уже рассчитан в системе по ответам участников опроса и подтягивается автоматически.</span>
+                  </div>
+                </div>
+                <div class="usage-note"><i data-lucide="message-circle-more" aria-hidden="true"></i><span><strong>Как использовать:</strong> на 1:1 опереться на сильные стороны и выбрать 1–2 зоны роста для обсуждения.</span></div>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="surveys" aria-labelledby="detail-surveys-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="detail-surveys-title">Прохождение опросов</h2>
+                  <p class="detail-subtitle">Статусы подтягиваются автоматически из реестра опросов TEAM</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="survey-list">
+                  <div class="survey-row"><div><div class="survey-name">Опрос 360</div><div class="survey-date">12.11.2026 · завершён</div></div><span class="survey-status ok">Пройден</span></div>
+                  <div class="survey-row"><div><div class="survey-name">Gallup Q12</div><div class="survey-date">Октябрь 2026 · завершён</div></div><span class="survey-status ok">Пройден</span></div>
+                  <div class="survey-row"><div><div class="survey-name">NPS</div><div class="survey-date">04.12.2026 · ожидается ответ</div></div><span class="survey-status wait">Ждёт</span></div>
+                  <div class="survey-row"><div><div class="survey-name">Пульс-опрос 2</div><div class="survey-date">Сентябрь 2026 · не завершён</div></div><span class="survey-status miss">Пропущен</span></div>
+                  <div class="survey-row"><div><div class="survey-name">Диагностика выгорания</div><div class="survey-date">Ноябрь 2026 · доступ только HR</div></div><span class="survey-status none">Скрыто</span></div>
+                </div>
+                <div class="usage-note"><i data-lucide="clipboard-check" aria-hidden="true"></i><span><strong>Как использовать:</strong> увидеть пропущенные волны и уточнить причину на ближайшем 1:1. Свободные ответы руководителю не раскрываются.</span></div>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="development" aria-labelledby="detail-development-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="detail-development-title">Развитие: 1:1 и ИПР</h2>
+                  <p class="detail-subtitle">Блок появляется только при наличии активного ИПР</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="timeline">
+                  <div class="timeline-item"><div class="timeline-date">14.11.26</div><div class="timeline-rail"><span class="timeline-dot"></span></div><div><div class="timeline-title">1:1 о развитии проведён</div><div class="timeline-note">Цель: расширение ответственности</div></div></div>
+                  <div class="timeline-item"><div class="timeline-date">18.11.26</div><div class="timeline-rail"><span class="timeline-dot"></span></div><div><div class="timeline-title">ИПР обновлён</div><div class="timeline-note">2 шага · 1 из 2 в работе</div></div></div>
+                  <div class="timeline-item"><div class="timeline-date">18.02.27</div><div class="timeline-rail"><span class="timeline-dot"></span></div><div><div class="timeline-title">Проверка прогресса</div><div class="timeline-note">Цель — роль Senior+ / Lead</div></div></div>
+                </div>
+                <div class="usage-note"><i data-lucide="eye" aria-hidden="true"></i><span><strong>Условие показа:</strong> если ИПР не ведётся, блок не отображается и не создаёт руководителю дополнительную задачу.</span></div>
+              </div>
+            </dialog>
           </section>
         </div>
       </div>
@@ -3758,6 +4669,103 @@
 
       root.querySelectorAll("[data-open-tab]").forEach((button) => {
         button.addEventListener("click", () => showPanel(button.dataset.openTab));
+      });
+
+      const detailDialogs = new Map(
+        Array.from(root.querySelectorAll("dialog.card-detail[data-detail]")).map((dialog) => [
+          dialog.dataset.detail,
+          dialog,
+        ]),
+      );
+
+      root.querySelectorAll("[data-detail-open]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const dialog = detailDialogs.get(button.dataset.detailOpen);
+          if (!dialog || dialog.open) return;
+          dialog.showModal();
+          if (globalThis.lucide) {
+            lucide.createIcons({ attrs: { width: 16, height: 16 } });
+          }
+        });
+      });
+
+      root.querySelectorAll("[data-detail-close]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const dialog = button.closest("dialog.card-detail");
+          if (dialog?.open) dialog.close();
+        });
+      });
+
+      detailDialogs.forEach((dialog) => {
+        dialog.addEventListener("click", (event) => {
+          if (event.target === dialog) dialog.close();
+        });
+      });
+
+      const helpTooltip = document.createElement("div");
+      helpTooltip.className = "mock-help-tooltip";
+      helpTooltip.id = "manager-employee-card-help-tooltip";
+      helpTooltip.setAttribute("role", "tooltip");
+      helpTooltip.hidden = true;
+      root.appendChild(helpTooltip);
+
+      const hasHostTooltips = Boolean(globalThis.openai);
+      root.querySelectorAll(".help-tip[data-tooltip]").forEach((button) => {
+        button.dataset.help = button.getAttribute("data-tooltip") || "";
+        button.removeAttribute("data-tooltip");
+        button.setAttribute("aria-describedby", "manager-employee-card-help-tooltip");
+      });
+
+      const tooltipTargets = Array.from(root.querySelectorAll("[data-help], [data-tooltip]")).filter(
+        (element) => element.hasAttribute("data-help") || !hasHostTooltips,
+      );
+      let activeTooltipTarget = null;
+
+      function positionHelpTooltip(target) {
+        const rect = target.getBoundingClientRect();
+        const tipRect = helpTooltip.getBoundingClientRect();
+        const margin = 8;
+        const centeredLeft = rect.left + rect.width / 2 - tipRect.width / 2;
+        const left = Math.min(
+          Math.max(margin, centeredLeft),
+          Math.max(margin, window.innerWidth - tipRect.width - margin),
+        );
+        let top = rect.bottom + margin;
+        if (top + tipRect.height > window.innerHeight - margin) {
+          top = rect.top - tipRect.height - margin;
+        }
+        helpTooltip.style.left = `${Math.round(left)}px`;
+        helpTooltip.style.top = `${Math.round(Math.max(margin, top))}px`;
+      }
+
+      function showHelpTooltip(target) {
+        const text = target.dataset.help || target.getAttribute("data-tooltip") || "";
+        if (!text) return;
+        activeTooltipTarget = target;
+        helpTooltip.textContent = text;
+        helpTooltip.hidden = false;
+        positionHelpTooltip(target);
+      }
+
+      function hideHelpTooltip(target) {
+        if (target && activeTooltipTarget !== target) return;
+        activeTooltipTarget = null;
+        helpTooltip.hidden = true;
+      }
+
+      tooltipTargets.forEach((target) => {
+        target.addEventListener("pointerenter", () => showHelpTooltip(target));
+        target.addEventListener("pointerleave", () => hideHelpTooltip(target));
+        target.addEventListener("focusin", () => showHelpTooltip(target));
+        target.addEventListener("focusout", () => hideHelpTooltip(target));
+      });
+
+      document.addEventListener("scroll", () => hideHelpTooltip(), true);
+      window.addEventListener("resize", () => hideHelpTooltip());
+      document.addEventListener("pointerdown", (event) => {
+        if (activeTooltipTarget && !event.target.closest("[data-help], [data-tooltip]")) {
+          hideHelpTooltip();
+        }
       });
     })();
   </script>
