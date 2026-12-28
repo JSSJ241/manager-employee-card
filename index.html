@@ -2430,6 +2430,11 @@
       background: var(--panel);
     }
 
+    #managerEmployeeCardMockup .manager-addons > .reports-panel {
+      margin-top: 13px;
+      margin-bottom: 0;
+    }
+
     #managerEmployeeCardMockup .subpanel-head {
       display: flex;
       align-items: flex-start;
@@ -4335,7 +4340,6 @@
                   <div class="usage-note"><i data-lucide="triangle-alert" aria-hidden="true"></i><span><strong>Важно:</strong> до запуска нужно утвердить источники, веса и пороги расчёта позиции.</span></div>
                   <div class="grid-caption">
                     <div><strong>Потенциальный лидер · 8 из 9</strong><br>Высокая результативность, средний потенциал.</div>
-                    <span class="tag">Черновик методики</span>
                   </div>
                 </section>
               </div>
@@ -4500,6 +4504,264 @@
             </div>
             <a class="home-calendar-full-link" href="https://team.pixelplus.ru/status/" target="_blank" rel="noopener">Открыть полный график отсутствий <i data-lucide="external-link" aria-hidden="true"></i></a>
           </article>
+
+          <section class="manager-addons" aria-label="Блоки для руководителя">
+            <section class="manager-actions-panel" aria-label="Быстрые переходы руководителя">
+              <div class="subpanel-head">
+                <div>
+                  <h3 class="subpanel-title">Быстрые переходы</h3>
+                  <p class="subpanel-subtitle">Регулярные задачи руководителя по отсутствиям и запросам</p>
+                </div>
+              </div>
+              <div class="manager-actions-grid">
+                <a class="manager-action urgent" href="https://team.pixelplus.ru/request/unconfirmedQuery.php" target="_blank" rel="noopener">
+                  <span class="manager-action-icon"><i data-lucide="bell-ring" class="icon" aria-hidden="true"></i></span>
+                  <span class="manager-action-copy"><strong>Неподтверждённые запросы</strong><span>Ждут подтверждения руководителя</span></span>
+                  <span class="manager-action-count">3</span>
+                </a>
+                <a class="manager-action" href="https://team.pixelplus.ru/absence/plan/" target="_blank" rel="noopener">
+                  <span class="manager-action-icon"><i data-lucide="calendar-heart" class="icon" aria-hidden="true"></i></span>
+                  <span class="manager-action-copy"><strong>Запланированные отпуска</strong><span>Открыть план отпусков команды</span></span>
+                  <i data-lucide="external-link" class="icon manager-action-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="manager-action" href="https://team.pixelplus.ru/status/" target="_blank" rel="noopener">
+                  <span class="manager-action-icon"><i data-lucide="calendar-days" class="icon" aria-hidden="true"></i></span>
+                  <span class="manager-action-copy"><strong>График отсутствий</strong><span>Открыть статусы команды</span></span>
+                  <i data-lucide="external-link" class="icon manager-action-arrow" aria-hidden="true"></i>
+                </a>
+                <button type="button" class="manager-action" data-detail-open="vacations">
+                  <span class="manager-action-icon"><i data-lucide="calendar-clock" class="icon" aria-hidden="true"></i></span>
+                  <span class="manager-action-copy"><strong>Остаток отпуска</strong><span>Ежегодный оплачиваемый отпуск</span></span>
+                  <span class="report-meta"><em>14</em>дней</span>
+                </button>
+              </div>
+            </section>
+
+            <div class="summary-metrics extension-metrics">
+              <button type="button" class="metric quick-metric" data-detail-open="ninebox">
+                <div class="metric-label">9 Box Grid</div>
+                <div class="metric-value">Звезда</div>
+                <span class="metric-open">Описание методики <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+              </button>
+              <button type="button" class="metric quick-metric" data-detail-open="survey360">
+                <div class="metric-label">Опрос 360</div>
+                <div class="metric-value">21,4</div>
+                <div class="metric-note">из 25 баллов</div>
+                <span class="metric-open">Открыть детали <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+              </button>
+              <div class="metric">
+                <div class="metric-label metric-label-row">
+                  <span>Вовлечённость</span>
+                  <button type="button" class="help-tip" aria-label="Как считается вовлечённость" data-tooltip="Среднее по ответам сотрудника на опрос вовлечённости: сумма баллов делится на количество вопросов. Больше 4 — активно вовлечён.">
+                    <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <div class="metric-value engagement-inline">4,2 <small>/ 5</small></div>
+                <div class="metric-note">активно вовлечён</div>
+              </div>
+            </div>
+
+            <section class="quick-signals" aria-label="На что обратить внимание">
+              <div class="quick-signals-head">
+                <h3 class="quick-signals-title">На что обратить внимание</h3>
+                <button type="button" class="help-tip" aria-label="О сигналах для руководителя" data-tooltip="Автоматические сигналы по срокам и статусам. Каждый сигнал содержит конкретное действие; это повод для нейтрального контакта, а не кадровое решение.">
+                  <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
+                </button>
+                <span class="quick-signals-hint">Не больше 2–3 сигналов, каждый с действием</span>
+              </div>
+              <div class="quick-signal-list">
+                <div class="quick-signal-item"><i data-lucide="circle-alert" aria-hidden="true"></i><div><strong>Один пропуск опроса</strong>Уточнить причину на ближайшем 1:1.</div></div>
+                <div class="quick-signal-item info"><i data-lucide="clock" aria-hidden="true"></i><div><strong>NPS ждёт ответа</strong>Напомнить сотруднику до закрытия волны.</div></div>
+              </div>
+            </section>
+
+            <div class="quick-grid">
+              <button type="button" class="quick-card" data-detail-open="surveys">
+                <span class="quick-card-icon"><i data-lucide="clipboard-list" class="icon" aria-hidden="true"></i></span>
+                <span class="quick-card-copy">
+                  <span class="quick-card-kicker">Прохождение опросов</span>
+                  <span class="quick-card-title">6 из 7 пройдено</span>
+                  <span class="quick-card-note">Пропущен пульс-опрос 2 · NPS ждёт ответа</span>
+                </span>
+                <span class="quick-card-action">Открыть <i data-lucide="chevron-right" aria-hidden="true"></i></span>
+              </button>
+            </div>
+
+            <div class="addons-materials">
+              <div class="addons-materials-head">
+                <h3 class="addons-materials-title">Материалы сотрудника</h3>
+                <button type="button" class="help-tip" aria-label="О материалах сотрудника" data-tooltip="Ссылки на рабочую задачу и файл мотивации показываются, если они заполнены у сотрудника. Если ссылки нет, вместо неё показываем «Нет данных».">
+                  <i data-lucide="circle-help" class="icon" aria-hidden="true"></i>
+                </button>
+                <span class="addons-materials-hint">Показываются, если заполнены у сотрудника</span>
+              </div>
+              <div class="addons-materials-grid">
+                <button type="button" class="resource-link">
+                  <span class="resource-icon"><i data-lucide="list-checks" class="icon" aria-hidden="true"></i></span>
+                  <span class="resource-text"><strong>Рабочая задача</strong><span>Пиксель План · открыть задачу сотрудника</span></span>
+                  <i data-lucide="external-link" class="icon" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="resource-link">
+                  <span class="resource-icon"><i data-lucide="file-text" class="icon" aria-hidden="true"></i></span>
+                  <span class="resource-text"><strong>Файл мотивации</strong><span>Кадровые документы · открыть файл</span></span>
+                  <i data-lucide="external-link" class="icon" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+
+            <section class="reports-panel" aria-label="Список подчинённых">
+              <div class="subpanel-head">
+                <div>
+                  <h3 class="subpanel-title">Мои сотрудники</h3>
+                  <p class="subpanel-subtitle">Быстрый переход в карточки подчинённых</p>
+                </div>
+                <button type="button" class="subpanel-link">Показать всех · 8</button>
+              </div>
+              <div class="reports-grid">
+                <button type="button" class="report-person current">
+                  <span class="report-avatar">АМ</span>
+                  <span class="report-copy"><strong>Анна Морозова</strong><span>Senior SEO-специалист</span></span>
+                  <span class="report-meta"><em>Открыта</em>сейчас</span>
+                </button>
+                <button type="button" class="report-person">
+                  <span class="report-avatar">АО</span>
+                  <span class="report-copy"><strong>Алексей Орлов</strong><span>SEO-специалист</span></span>
+                  <span class="report-meta"><em>В работе</em>онлайн</span>
+                </button>
+                <button type="button" class="report-person">
+                  <span class="report-avatar">МВ</span>
+                  <span class="report-copy"><strong>Мария Волкова</strong><span>Аккаунт-менеджер</span></span>
+                  <span class="report-meta"><em>Отпуск</em>22–26 дек</span>
+                </button>
+                <button type="button" class="report-person">
+                  <span class="report-avatar">ИБ</span>
+                  <span class="report-copy"><strong>Игорь Белов</strong><span>Младший SEO-специалист</span></span>
+                  <span class="report-meta"><em>В работе</em>удалённо</span>
+                </button>
+                <button type="button" class="report-person">
+                  <span class="report-avatar">ОС</span>
+                  <span class="report-copy"><strong>Ольга Соколова</strong><span>Менеджер проектов</span></span>
+                  <span class="report-meta"><em>В работе</em>онлайн</span>
+                </button>
+                <button type="button" class="report-person">
+                  <span class="report-avatar">ДЛ</span>
+                  <span class="report-copy"><strong>Дмитрий Лебедев</strong><span>SEO-аналитик</span></span>
+                  <span class="report-meta">Отсутствует 18–19 дек</span>
+                </button>
+              </div>
+            </section>
+
+            <dialog class="card-detail" data-detail="vacations" aria-labelledby="detail-vacations-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="detail-vacations-title">Остатки отпусков</h2>
+                  <p class="detail-subtitle">Анна Морозова</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="vacation-balance">
+                  <div class="vacation-value"><span>Остаток ежегодного отпуска</span><strong>14 дней</strong></div>
+                </div>
+                <div class="usage-note"><i data-lucide="info" aria-hidden="true"></i><span><strong>Источник:</strong> фактический остаток дней сотрудника. Перед увольнением нужно отдельно сверить использованные дни, компенсацию и удержания с кадровым учётом и бухгалтерией.</span></div>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="ninebox" aria-labelledby="detail-ninebox-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="detail-ninebox-title">9 Box Grid: черновик методики</h2>
+                  <p class="detail-subtitle">Оценка не используется до утверждения критериев и порогов</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <section class="panel matrix-large">
+                  <div class="grid-layout" role="img" aria-label="Принцип матрицы 9 Box Grid: результативность по строкам и потенциал по столбцам. Итоговая позиция сотрудника пока не рассчитывается">
+                    <div class="grid-columns" aria-hidden="true"><span>Низкий потенциал</span><span>Средний потенциал</span><span>Высокий потенциал</span></div>
+                    <div class="axis-y">Результат</div>
+                    <div class="nine-grid">
+                      <div class="grid-cell expert"><span class="grid-cell-label">Надёжный эксперт</span></div>
+                      <div class="grid-cell growth"><span class="grid-cell-label">Потенциальный лидер</span></div>
+                      <div class="grid-cell star"><span class="grid-cell-label">Звезда</span></div>
+                      <div class="grid-cell stable"><span class="grid-cell-label">Стабильный исполнитель</span></div>
+                      <div class="grid-cell core"><span class="grid-cell-label">Ядро</span></div>
+                      <div class="grid-cell uneven"><span class="grid-cell-label">Высокий потенциал, средняя отдача</span></div>
+                      <div class="grid-cell risk"><span class="grid-cell-label">Зона риска</span></div>
+                      <div class="grid-cell potential-gap"><span class="grid-cell-label">Не реализует потенциал</span></div>
+                      <div class="grid-cell ready"><span class="grid-cell-label">Потенциал без результатов</span></div>
+                    </div>
+                    <div class="axis-x">Потенциал</div>
+                  </div>
+                  <div class="matrix-note"><strong>Строки:</strong> высокая, средняя и низкая результативность в текущей роли.</div>
+                    <div class="prefill-item"><strong>Результативность — предлагаемые источники</strong>KPI и выполнение плана. До запуска нужно утвердить перечень показателей, веса, пороги и период оценки.</div>
+                    <div class="prefill-item"><strong>Потенциал — предлагаемые источники</strong>Данные 360. До запуска нужно утвердить используемые блоки, минимальное число оценок и пороги.</div>
+                  </div>
+                  <div class="usage-note"><i data-lucide="mouse-pointer-click" aria-hidden="true"></i><span><strong>Предлагаемый процесс:</strong> после утверждения методики система предзаполняет позицию, а руководитель только подтверждает или корректирует её на плановой калибровке.</span></div>
+                </section>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="survey360" aria-labelledby="detail-360-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="detail-360-title">Опрос 360</h2>
+                  <p class="detail-subtitle">Последняя завершённая волна · ноябрь 2026</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="score-360">
+                  <div class="score-360-value"><strong>21,4</strong><span>/ 25</span></div>
+                  <div class="score-360-copy">
+                    <strong>Сильный результат</strong>
+                    <span>Итоговый балл уже рассчитан в системе по ответам участников опроса и подтягивается автоматически.</span>
+                  </div>
+                </div>
+                <div class="usage-note"><i data-lucide="message-circle-more" aria-hidden="true"></i><span><strong>Как использовать:</strong> на 1:1 опереться на сильные стороны и выбрать 1–2 зоны роста для обсуждения.</span></div>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="surveys" aria-labelledby="detail-surveys-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="detail-surveys-title">Прохождение опросов</h2>
+                  <p class="detail-subtitle">Статусы подтягиваются автоматически из реестра опросов TEAM</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="survey-list">
+                  <div class="survey-row"><div><div class="survey-name">Опрос 360</div><div class="survey-date">12.11.2026 · завершён</div></div><span class="survey-status ok">Пройден</span></div>
+                  <div class="survey-row"><div><div class="survey-name">Gallup Q12</div><div class="survey-date">Октябрь 2026 · завершён</div></div><span class="survey-status ok">Пройден</span></div>
+                  <div class="survey-row"><div><div class="survey-name">NPS</div><div class="survey-date">04.12.2026 · ожидается ответ</div></div><span class="survey-status wait">Ждёт</span></div>
+                  <div class="survey-row"><div><div class="survey-name">Пульс-опрос 2</div><div class="survey-date">Сентябрь 2026 · не завершён</div></div><span class="survey-status miss">Пропущен</span></div>
+                  <div class="survey-row"><div><div class="survey-name">Диагностика выгорания</div><div class="survey-date">Ноябрь 2026 · доступ только HR</div></div><span class="survey-status none">Скрыто</span></div>
+                </div>
+                <div class="usage-note"><i data-lucide="clipboard-check" aria-hidden="true"></i><span><strong>Как использовать:</strong> увидеть пропущенные волны и уточнить причину на ближайшем 1:1. Свободные ответы руководителю не раскрываются.</span></div>
+              </div>
+            </dialog>
+
+            <dialog class="card-detail" data-detail="development" aria-labelledby="detail-development-title">
+              <div class="detail-head">
+                <div>
+                  <h2 class="detail-title" id="detail-development-title">Развитие: 1:1 и ИПР</h2>
+                  <p class="detail-subtitle">Блок появляется только при наличии активного ИПР</p>
+                </div>
+                <button type="button" class="detail-close" data-detail-close aria-label="Закрыть"><i data-lucide="x" class="icon" aria-hidden="true"></i></button>
+              </div>
+              <div class="detail-body">
+                <div class="timeline">
+                  <div class="timeline-item"><div class="timeline-date">14.11.26</div><div class="timeline-rail"><span class="timeline-dot"></span></div><div><div class="timeline-title">1:1 о развитии проведён</div><div class="timeline-note">Цель: расширение ответственности</div></div></div>
+                  <div class="timeline-item"><div class="timeline-date">18.11.26</div><div class="timeline-rail"><span class="timeline-dot"></span></div><div><div class="timeline-title">ИПР обновлён</div><div class="timeline-note">2 шага · 1 из 2 в работе</div></div></div>
+                  <div class="timeline-item"><div class="timeline-date">18.02.27</div><div class="timeline-rail"><span class="timeline-dot"></span></div><div><div class="timeline-title">Проверка прогресса</div><div class="timeline-note">Цель — роль Senior+ / Lead</div></div></div>
+                </div>
+                <div class="usage-note"><i data-lucide="eye" aria-hidden="true"></i><span><strong>Условие показа:</strong> если ИПР не ведётся, блок не отображается и не создаёт руководителю дополнительную задачу.</span></div>
+              </div>
+            </dialog>
+
+          </section>
+
         </div>
       </div>
     </section>
